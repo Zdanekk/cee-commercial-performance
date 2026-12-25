@@ -1,0 +1,25 @@
+dataset,check,status,details
+Sales Actuals,Required columns,PASS,Missing columns: []
+Sales Actuals,Dataset not empty,PASS,Rows: 1440
+Sales Actuals,Missing values,PASS,Missing values: 0
+Sales Actuals,Duplicate keys,PASS,Rows with duplicate keys: 0
+Sales Budget,Required columns,PASS,Missing columns: []
+Sales Budget,Dataset not empty,PASS,Rows: 1620
+Sales Budget,Missing values,PASS,Missing values: 0
+Sales Budget,Duplicate keys,PASS,Rows with duplicate keys: 0
+Product Master,Required columns,PASS,Missing columns: []
+Product Master,Dataset not empty,PASS,Rows: 4
+Product Master,Missing values,PASS,Missing values: 0
+Product Master,Duplicate keys,PASS,Rows with duplicate keys: 0
+Sales Actuals,Valid reporting months,PASS,Data type: datetime64[us]
+Sales Actuals,Valid actual_packs,PASS,Data type: int64
+Sales Actuals,Valid actual_net_price_eur,PASS,Data type: float64
+Sales Actuals,Valid unit_cost_eur,PASS,Data type: float64
+Sales Actuals,Product master consistency,PASS,Unknown products: []
+Sales Budget,Valid reporting months,PASS,Data type: datetime64[us]
+Sales Budget,Valid budget_packs,PASS,Data type: int64
+Sales Budget,Valid budget_net_price_eur,PASS,Data type: float64
+Sales Budget,Product master consistency,PASS,Unknown products: []
+Product Master,Valid pack_size,PASS,Data type: int64
+Sales Actuals,Data coverage,PASS,"Expected: 1440, Missing: 0, Unexpected: 0"
+Sales Budget,Data coverage,PASS,"Expected: 1620, Missing: 0, Unexpected: 0"

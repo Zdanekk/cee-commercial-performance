@@ -1,0 +1,1441 @@
+month,country,product_id,customer_segment,actual_packs,actual_net_price_eur,unit_cost_eur,budget_packs,budget_net_price_eur,product_name,pack_size
+2024-12-01,Poland,DCL30,Independent Opticians,2039,25.28,12.27,2045,25.25,Daily Contact Lenses,30
+2024-12-01,Poland,DCL30,Optical Chains,2704,23.77,11.96,2882,23.99,Daily Contact Lenses,30
+2024-12-01,Poland,DCL30,Online Retailers,809,22.5,12.02,879,22.72,Daily Contact Lenses,30
+2024-12-01,Poland,MCL03,Independent Opticians,1137,28.79,13.8,1112,29.29,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Poland,MCL03,Optical Chains,1577,27.56,14.3,1550,27.83,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Poland,MCL03,Online Retailers,453,26.04,13.85,482,26.36,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Poland,MCL06,Independent Opticians,638,52.43,26.68,632,52.52,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Poland,MCL06,Optical Chains,859,49.09,25.32,903,49.89,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Poland,MCL06,Online Retailers,263,47.0,25.87,264,47.27,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Poland,MML30,Independent Opticians,362,44.07,21.51,367,44.44,Myopia Management Lenses,30
+2024-12-01,Poland,MML30,Optical Chains,549,42.02,22.43,523,42.22,Myopia Management Lenses,30
+2024-12-01,Poland,MML30,Online Retailers,163,39.25,21.53,160,40.0,Myopia Management Lenses,30
+2024-12-01,Czechia,DCL30,Independent Opticians,1092,25.26,11.84,1139,25.25,Daily Contact Lenses,30
+2024-12-01,Czechia,DCL30,Optical Chains,1560,23.97,12.13,1639,23.99,Daily Contact Lenses,30
+2024-12-01,Czechia,DCL30,Online Retailers,476,22.39,11.79,484,22.72,Daily Contact Lenses,30
+2024-12-01,Czechia,MCL03,Independent Opticians,575,29.0,14.08,611,29.29,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Czechia,MCL03,Optical Chains,854,27.91,14.23,884,27.83,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Czechia,MCL03,Online Retailers,276,26.3,13.7,260,26.36,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Czechia,MCL06,Independent Opticians,361,53.0,26.69,355,52.52,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Czechia,MCL06,Optical Chains,497,49.45,26.58,503,49.89,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Czechia,MCL06,Online Retailers,148,46.82,26.75,152,47.27,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Czechia,MML30,Independent Opticians,215,44.39,21.61,205,44.44,Myopia Management Lenses,30
+2024-12-01,Czechia,MML30,Optical Chains,295,42.44,22.11,300,42.22,Myopia Management Lenses,30
+2024-12-01,Czechia,MML30,Online Retailers,92,39.7,21.61,90,40.0,Myopia Management Lenses,30
+2024-12-01,Slovakia,DCL30,Independent Opticians,573,25.04,11.74,552,25.25,Daily Contact Lenses,30
+2024-12-01,Slovakia,DCL30,Optical Chains,729,23.88,11.95,771,23.99,Daily Contact Lenses,30
+2024-12-01,Slovakia,DCL30,Online Retailers,221,22.9,12.33,234,22.72,Daily Contact Lenses,30
+2024-12-01,Slovakia,MCL03,Independent Opticians,304,28.74,14.13,292,29.29,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovakia,MCL03,Optical Chains,402,27.91,13.84,420,27.83,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovakia,MCL03,Online Retailers,124,26.12,13.7,129,26.36,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovakia,MCL06,Independent Opticians,163,51.59,26.57,170,52.52,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovakia,MCL06,Optical Chains,240,49.04,26.34,246,49.89,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovakia,MCL06,Online Retailers,68,46.7,26.57,72,47.27,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovakia,MML30,Independent Opticians,98,44.83,22.17,99,44.44,Myopia Management Lenses,30
+2024-12-01,Slovakia,MML30,Optical Chains,141,42.5,21.82,142,42.22,Myopia Management Lenses,30
+2024-12-01,Slovakia,MML30,Online Retailers,40,39.75,21.54,42,40.0,Myopia Management Lenses,30
+2024-12-01,Hungary,DCL30,Independent Opticians,825,24.78,11.81,837,25.25,Daily Contact Lenses,30
+2024-12-01,Hungary,DCL30,Optical Chains,1202,24.04,11.71,1212,23.99,Daily Contact Lenses,30
+2024-12-01,Hungary,DCL30,Online Retailers,352,22.56,11.86,360,22.72,Daily Contact Lenses,30
+2024-12-01,Hungary,MCL03,Independent Opticians,454,29.24,13.75,466,29.29,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Hungary,MCL03,Optical Chains,649,27.95,13.66,660,27.83,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Hungary,MCL03,Online Retailers,187,25.91,14.33,201,26.36,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Hungary,MCL06,Independent Opticians,263,51.6,26.71,265,52.52,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Hungary,MCL06,Optical Chains,352,49.41,25.73,372,49.89,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Hungary,MCL06,Online Retailers,113,47.49,26.48,114,47.27,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Hungary,MML30,Independent Opticians,145,44.63,22.03,156,44.44,Myopia Management Lenses,30
+2024-12-01,Hungary,MML30,Optical Chains,220,42.59,22.41,220,42.22,Myopia Management Lenses,30
+2024-12-01,Hungary,MML30,Online Retailers,68,39.46,22.34,66,40.0,Myopia Management Lenses,30
+2024-12-01,Slovenia,DCL30,Independent Opticians,351,25.44,11.85,367,25.25,Daily Contact Lenses,30
+2024-12-01,Slovenia,DCL30,Optical Chains,489,24.03,12.02,513,23.99,Daily Contact Lenses,30
+2024-12-01,Slovenia,DCL30,Online Retailers,151,22.63,11.69,154,22.72,Daily Contact Lenses,30
+2024-12-01,Slovenia,MCL03,Independent Opticians,195,29.54,13.91,195,29.29,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovenia,MCL03,Optical Chains,285,27.87,14.1,287,27.83,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovenia,MCL03,Online Retailers,81,26.29,13.85,86,26.36,Monthly Contact Lenses - 3 Pack,3
+2024-12-01,Slovenia,MCL06,Independent Opticians,105,52.74,26.04,113,52.52,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovenia,MCL06,Optical Chains,166,49.28,25.62,163,49.89,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovenia,MCL06,Online Retailers,47,47.33,26.62,48,47.27,Monthly Contact Lenses - 6 Pack,6
+2024-12-01,Slovenia,MML30,Independent Opticians,66,44.88,21.82,66,44.44,Myopia Management Lenses,30
+2024-12-01,Slovenia,MML30,Optical Chains,97,42.09,22.34,93,42.22,Myopia Management Lenses,30
+2024-12-01,Slovenia,MML30,Online Retailers,29,39.56,21.36,28,40.0,Myopia Management Lenses,30
+2025-01-01,Poland,DCL30,Independent Opticians,1933,25.24,12.06,1883,25.25,Daily Contact Lenses,30
+2025-01-01,Poland,DCL30,Optical Chains,2589,24.13,11.92,2669,23.99,Daily Contact Lenses,30
+2025-01-01,Poland,DCL30,Online Retailers,765,22.87,12.03,804,22.72,Daily Contact Lenses,30
+2025-01-01,Poland,MCL03,Independent Opticians,951,29.49,13.61,1031,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Poland,MCL03,Optical Chains,1425,27.65,14.11,1465,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Poland,MCL03,Online Retailers,439,26.62,14.4,438,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Poland,MCL06,Independent Opticians,577,52.47,26.17,579,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Poland,MCL06,Optical Chains,855,49.89,25.93,819,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Poland,MCL06,Online Retailers,255,46.62,25.48,243,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Poland,MML30,Independent Opticians,337,43.68,22.42,339,44.44,Myopia Management Lenses,30
+2025-01-01,Poland,MML30,Optical Chains,459,42.04,22.46,480,42.22,Myopia Management Lenses,30
+2025-01-01,Poland,MML30,Online Retailers,144,39.4,22.09,145,40.0,Myopia Management Lenses,30
+2025-01-01,Czechia,DCL30,Independent Opticians,1089,25.32,11.77,1062,25.25,Daily Contact Lenses,30
+2025-01-01,Czechia,DCL30,Optical Chains,1549,23.61,12.28,1480,23.99,Daily Contact Lenses,30
+2025-01-01,Czechia,DCL30,Online Retailers,454,22.49,12.04,441,22.72,Daily Contact Lenses,30
+2025-01-01,Czechia,MCL03,Independent Opticians,577,28.91,13.99,566,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Czechia,MCL03,Optical Chains,840,27.85,14.39,809,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Czechia,MCL03,Online Retailers,248,26.32,14.21,246,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Czechia,MCL06,Independent Opticians,325,52.21,26.18,324,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Czechia,MCL06,Optical Chains,453,49.32,25.32,468,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Czechia,MCL06,Online Retailers,136,46.76,26.22,140,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Czechia,MML30,Independent Opticians,188,44.6,21.37,190,44.44,Myopia Management Lenses,30
+2025-01-01,Czechia,MML30,Optical Chains,282,42.13,21.51,275,42.22,Myopia Management Lenses,30
+2025-01-01,Czechia,MML30,Online Retailers,82,39.56,21.38,81,40.0,Myopia Management Lenses,30
+2025-01-01,Slovakia,DCL30,Independent Opticians,520,25.01,11.81,495,25.25,Daily Contact Lenses,30
+2025-01-01,Slovakia,DCL30,Optical Chains,715,23.65,11.96,710,23.99,Daily Contact Lenses,30
+2025-01-01,Slovakia,DCL30,Online Retailers,215,22.47,12.22,218,22.72,Daily Contact Lenses,30
+2025-01-01,Slovakia,MCL03,Independent Opticians,279,28.96,13.76,275,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovakia,MCL03,Optical Chains,399,27.71,14.42,388,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovakia,MCL03,Online Retailers,113,26.47,13.87,118,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovakia,MCL06,Independent Opticians,162,52.97,25.5,154,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovakia,MCL06,Optical Chains,214,50.05,26.73,225,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovakia,MCL06,Online Retailers,68,46.96,25.97,67,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovakia,MML30,Independent Opticians,89,43.75,21.7,91,44.44,Myopia Management Lenses,30
+2025-01-01,Slovakia,MML30,Optical Chains,126,42.39,22.19,130,42.22,Myopia Management Lenses,30
+2025-01-01,Slovakia,MML30,Online Retailers,41,39.24,22.16,40,40.0,Myopia Management Lenses,30
+2025-01-01,Hungary,DCL30,Independent Opticians,795,24.76,12.03,781,25.25,Daily Contact Lenses,30
+2025-01-01,Hungary,DCL30,Optical Chains,1082,23.76,12.0,1104,23.99,Daily Contact Lenses,30
+2025-01-01,Hungary,DCL30,Online Retailers,342,22.71,12.12,332,22.72,Daily Contact Lenses,30
+2025-01-01,Hungary,MCL03,Independent Opticians,437,29.26,13.98,436,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Hungary,MCL03,Optical Chains,596,27.77,14.32,622,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Hungary,MCL03,Online Retailers,191,26.03,14.07,185,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Hungary,MCL06,Independent Opticians,254,52.62,25.81,241,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Hungary,MCL06,Optical Chains,334,49.2,25.53,353,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Hungary,MCL06,Online Retailers,106,47.08,25.75,105,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Hungary,MML30,Independent Opticians,136,44.68,21.62,144,44.44,Myopia Management Lenses,30
+2025-01-01,Hungary,MML30,Optical Chains,195,41.78,21.73,204,42.22,Myopia Management Lenses,30
+2025-01-01,Hungary,MML30,Online Retailers,63,39.68,21.93,61,40.0,Myopia Management Lenses,30
+2025-01-01,Slovenia,DCL30,Independent Opticians,351,25.07,11.93,331,25.25,Daily Contact Lenses,30
+2025-01-01,Slovenia,DCL30,Optical Chains,476,24.13,11.74,489,23.99,Daily Contact Lenses,30
+2025-01-01,Slovenia,DCL30,Online Retailers,140,22.37,11.93,144,22.72,Daily Contact Lenses,30
+2025-01-01,Slovenia,MCL03,Independent Opticians,177,28.81,13.84,181,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovenia,MCL03,Optical Chains,258,27.54,13.9,260,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovenia,MCL03,Online Retailers,79,26.34,14.28,79,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-01-01,Slovenia,MCL06,Independent Opticians,108,52.94,25.92,103,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovenia,MCL06,Optical Chains,152,49.38,26.6,151,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovenia,MCL06,Online Retailers,46,47.01,25.96,45,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-01-01,Slovenia,MML30,Independent Opticians,62,44.16,22.5,62,44.44,Myopia Management Lenses,30
+2025-01-01,Slovenia,MML30,Optical Chains,86,42.01,22.49,87,42.22,Myopia Management Lenses,30
+2025-01-01,Slovenia,MML30,Online Retailers,27,39.46,21.4,26,40.0,Myopia Management Lenses,30
+2025-02-01,Poland,DCL30,Independent Opticians,1822,24.85,11.74,1823,25.25,Daily Contact Lenses,30
+2025-02-01,Poland,DCL30,Optical Chains,2556,23.76,11.66,2611,23.99,Daily Contact Lenses,30
+2025-02-01,Poland,DCL30,Online Retailers,788,22.38,11.95,766,22.72,Daily Contact Lenses,30
+2025-02-01,Poland,MCL03,Independent Opticians,1011,29.03,13.84,988,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Poland,MCL03,Optical Chains,1414,27.66,13.58,1390,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Poland,MCL03,Online Retailers,420,26.08,13.99,425,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Poland,MCL06,Independent Opticians,584,51.51,26.7,558,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Poland,MCL06,Optical Chains,795,49.14,25.96,791,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Poland,MCL06,Online Retailers,239,46.89,25.66,237,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Poland,MML30,Independent Opticians,344,43.79,22.36,332,44.44,Myopia Management Lenses,30
+2025-02-01,Poland,MML30,Optical Chains,493,41.83,21.81,466,42.22,Myopia Management Lenses,30
+2025-02-01,Poland,MML30,Online Retailers,143,39.35,21.79,144,40.0,Myopia Management Lenses,30
+2025-02-01,Czechia,DCL30,Independent Opticians,999,25.2,11.95,1021,25.25,Daily Contact Lenses,30
+2025-02-01,Czechia,DCL30,Optical Chains,1378,23.96,12.34,1445,23.99,Daily Contact Lenses,30
+2025-02-01,Czechia,DCL30,Online Retailers,411,22.94,11.79,438,22.72,Daily Contact Lenses,30
+2025-02-01,Czechia,MCL03,Independent Opticians,537,29.07,13.72,544,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Czechia,MCL03,Optical Chains,739,27.86,14.38,807,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Czechia,MCL03,Online Retailers,245,25.85,13.75,238,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Czechia,MCL06,Independent Opticians,301,52.69,25.23,318,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Czechia,MCL06,Optical Chains,427,49.31,26.13,442,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Czechia,MCL06,Online Retailers,133,47.55,25.79,135,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Czechia,MML30,Independent Opticians,186,43.62,22.14,185,44.44,Myopia Management Lenses,30
+2025-02-01,Czechia,MML30,Optical Chains,247,41.43,22.66,269,42.22,Myopia Management Lenses,30
+2025-02-01,Czechia,MML30,Online Retailers,75,39.79,21.47,80,40.0,Myopia Management Lenses,30
+2025-02-01,Slovakia,DCL30,Independent Opticians,513,24.8,12.07,490,25.25,Daily Contact Lenses,30
+2025-02-01,Slovakia,DCL30,Optical Chains,703,24.17,12.02,694,23.99,Daily Contact Lenses,30
+2025-02-01,Slovakia,DCL30,Online Retailers,219,22.79,11.9,209,22.72,Daily Contact Lenses,30
+2025-02-01,Slovakia,MCL03,Independent Opticians,256,28.76,13.64,268,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovakia,MCL03,Optical Chains,392,27.76,13.97,381,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovakia,MCL03,Online Retailers,109,26.55,13.65,112,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovakia,MCL06,Independent Opticians,152,52.98,25.31,154,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovakia,MCL06,Optical Chains,222,50.34,25.74,220,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovakia,MCL06,Online Retailers,62,47.12,26.48,64,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovakia,MML30,Independent Opticians,84,43.67,22.44,89,44.44,Myopia Management Lenses,30
+2025-02-01,Slovakia,MML30,Optical Chains,128,41.88,21.69,125,42.22,Myopia Management Lenses,30
+2025-02-01,Slovakia,MML30,Online Retailers,38,39.21,22.62,38,40.0,Myopia Management Lenses,30
+2025-02-01,Hungary,DCL30,Independent Opticians,759,25.07,11.86,756,25.25,Daily Contact Lenses,30
+2025-02-01,Hungary,DCL30,Optical Chains,1105,24.1,12.22,1097,23.99,Daily Contact Lenses,30
+2025-02-01,Hungary,DCL30,Online Retailers,337,22.83,12.17,330,22.72,Daily Contact Lenses,30
+2025-02-01,Hungary,MCL03,Independent Opticians,419,28.72,14.11,421,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Hungary,MCL03,Optical Chains,612,27.8,13.96,585,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Hungary,MCL03,Online Retailers,187,25.9,14.05,181,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Hungary,MCL06,Independent Opticians,247,52.83,25.47,233,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Hungary,MCL06,Optical Chains,329,50.36,25.38,331,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Hungary,MCL06,Online Retailers,97,46.54,25.68,101,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Hungary,MML30,Independent Opticians,143,44.68,22.46,138,44.44,Myopia Management Lenses,30
+2025-02-01,Hungary,MML30,Optical Chains,192,42.33,22.54,201,42.22,Myopia Management Lenses,30
+2025-02-01,Hungary,MML30,Online Retailers,61,39.32,21.83,60,40.0,Myopia Management Lenses,30
+2025-02-01,Slovenia,DCL30,Independent Opticians,312,25.23,12.23,325,25.25,Daily Contact Lenses,30
+2025-02-01,Slovenia,DCL30,Optical Chains,445,23.62,12.02,476,23.99,Daily Contact Lenses,30
+2025-02-01,Slovenia,DCL30,Online Retailers,138,22.45,11.75,139,22.72,Daily Contact Lenses,30
+2025-02-01,Slovenia,MCL03,Independent Opticians,174,29.52,13.83,178,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovenia,MCL03,Optical Chains,240,28.01,13.96,252,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovenia,MCL03,Online Retailers,80,26.52,13.74,78,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-02-01,Slovenia,MCL06,Independent Opticians,98,52.74,26.2,100,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovenia,MCL06,Optical Chains,136,49.6,26.74,142,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovenia,MCL06,Online Retailers,42,47.52,26.07,43,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-02-01,Slovenia,MML30,Independent Opticians,56,44.14,22.09,61,44.44,Myopia Management Lenses,30
+2025-02-01,Slovenia,MML30,Optical Chains,85,42.29,21.59,86,42.22,Myopia Management Lenses,30
+2025-02-01,Slovenia,MML30,Online Retailers,26,40.33,22.48,26,40.0,Myopia Management Lenses,30
+2025-03-01,Poland,DCL30,Independent Opticians,2025,25.06,11.82,2035,25.25,Daily Contact Lenses,30
+2025-03-01,Poland,DCL30,Optical Chains,2800,23.99,12.13,2907,23.99,Daily Contact Lenses,30
+2025-03-01,Poland,DCL30,Online Retailers,879,22.83,11.71,859,22.72,Daily Contact Lenses,30
+2025-03-01,Poland,MCL03,Independent Opticians,1072,29.0,14.32,1085,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Poland,MCL03,Optical Chains,1455,27.93,13.94,1578,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Poland,MCL03,Online Retailers,459,26.45,13.68,471,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Poland,MCL06,Independent Opticians,585,52.68,25.71,616,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Poland,MCL06,Optical Chains,839,49.41,26.59,870,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Poland,MCL06,Online Retailers,252,46.82,26.58,268,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Poland,MML30,Independent Opticians,352,44.54,22.42,361,44.44,Myopia Management Lenses,30
+2025-03-01,Poland,MML30,Optical Chains,505,42.31,22.32,530,42.22,Myopia Management Lenses,30
+2025-03-01,Poland,MML30,Online Retailers,156,39.5,21.68,155,40.0,Myopia Management Lenses,30
+2025-03-01,Czechia,DCL30,Independent Opticians,1169,25.18,11.91,1105,25.25,Daily Contact Lenses,30
+2025-03-01,Czechia,DCL30,Optical Chains,1604,23.74,12.29,1624,23.99,Daily Contact Lenses,30
+2025-03-01,Czechia,DCL30,Online Retailers,496,22.68,12.27,474,22.72,Daily Contact Lenses,30
+2025-03-01,Czechia,MCL03,Independent Opticians,641,29.3,13.91,604,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Czechia,MCL03,Optical Chains,869,27.75,14.12,878,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Czechia,MCL03,Online Retailers,247,26.02,13.88,266,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Czechia,MCL06,Independent Opticians,325,51.81,25.25,343,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Czechia,MCL06,Optical Chains,511,49.39,26.65,492,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Czechia,MCL06,Online Retailers,150,46.73,25.36,150,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Czechia,MML30,Independent Opticians,202,44.12,22.09,208,44.44,Myopia Management Lenses,30
+2025-03-01,Czechia,MML30,Optical Chains,297,42.16,22.0,291,42.22,Myopia Management Lenses,30
+2025-03-01,Czechia,MML30,Online Retailers,81,40.23,21.49,86,40.0,Myopia Management Lenses,30
+2025-03-01,Slovakia,DCL30,Independent Opticians,559,25.18,11.68,530,25.25,Daily Contact Lenses,30
+2025-03-01,Slovakia,DCL30,Optical Chains,786,23.56,11.68,764,23.99,Daily Contact Lenses,30
+2025-03-01,Slovakia,DCL30,Online Retailers,231,22.86,11.94,228,22.72,Daily Contact Lenses,30
+2025-03-01,Slovakia,MCL03,Independent Opticians,299,29.01,13.92,297,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovakia,MCL03,Optical Chains,422,28.06,14.06,415,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovakia,MCL03,Online Retailers,124,26.33,13.73,126,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovakia,MCL06,Independent Opticians,166,51.55,25.96,169,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovakia,MCL06,Optical Chains,223,49.02,26.33,240,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovakia,MCL06,Online Retailers,72,47.21,25.73,71,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovakia,MML30,Independent Opticians,103,43.81,21.82,100,44.44,Myopia Management Lenses,30
+2025-03-01,Slovakia,MML30,Optical Chains,138,42.44,22.4,142,42.22,Myopia Management Lenses,30
+2025-03-01,Slovakia,MML30,Online Retailers,40,39.88,21.59,43,40.0,Myopia Management Lenses,30
+2025-03-01,Hungary,DCL30,Independent Opticians,847,24.93,12.11,829,25.25,Daily Contact Lenses,30
+2025-03-01,Hungary,DCL30,Optical Chains,1182,23.9,11.71,1184,23.99,Daily Contact Lenses,30
+2025-03-01,Hungary,DCL30,Online Retailers,343,22.54,11.83,367,22.72,Daily Contact Lenses,30
+2025-03-01,Hungary,MCL03,Independent Opticians,453,28.99,14.28,457,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Hungary,MCL03,Optical Chains,622,28.05,14.15,651,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Hungary,MCL03,Online Retailers,202,26.0,13.74,197,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Hungary,MCL06,Independent Opticians,257,52.0,25.83,262,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Hungary,MCL06,Optical Chains,379,49.17,26.73,378,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Hungary,MCL06,Online Retailers,105,47.69,26.65,111,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Hungary,MML30,Independent Opticians,144,44.16,22.34,156,44.44,Myopia Management Lenses,30
+2025-03-01,Hungary,MML30,Optical Chains,226,41.98,22.48,214,42.22,Myopia Management Lenses,30
+2025-03-01,Hungary,MML30,Online Retailers,64,40.03,21.41,66,40.0,Myopia Management Lenses,30
+2025-03-01,Slovenia,DCL30,Independent Opticians,369,25.47,12.07,363,25.25,Daily Contact Lenses,30
+2025-03-01,Slovenia,DCL30,Optical Chains,486,23.87,11.72,507,23.99,Daily Contact Lenses,30
+2025-03-01,Slovenia,DCL30,Online Retailers,148,22.72,11.72,152,22.72,Daily Contact Lenses,30
+2025-03-01,Slovenia,MCL03,Independent Opticians,204,29.57,13.92,196,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovenia,MCL03,Optical Chains,265,27.89,13.87,286,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovenia,MCL03,Online Retailers,84,26.6,13.66,85,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-03-01,Slovenia,MCL06,Independent Opticians,107,51.74,25.4,113,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovenia,MCL06,Optical Chains,154,49.6,26.33,161,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovenia,MCL06,Online Retailers,45,46.35,26.6,48,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-03-01,Slovenia,MML30,Independent Opticians,66,44.61,22.02,66,44.44,Myopia Management Lenses,30
+2025-03-01,Slovenia,MML30,Optical Chains,88,42.02,21.65,92,42.22,Myopia Management Lenses,30
+2025-03-01,Slovenia,MML30,Online Retailers,27,39.21,22.04,28,40.0,Myopia Management Lenses,30
+2025-04-01,Poland,DCL30,Independent Opticians,2039,25.47,12.25,2078,25.25,Daily Contact Lenses,30
+2025-04-01,Poland,DCL30,Optical Chains,3066,23.83,12.32,2965,23.99,Daily Contact Lenses,30
+2025-04-01,Poland,DCL30,Online Retailers,907,22.71,11.68,870,22.72,Daily Contact Lenses,30
+2025-04-01,Poland,MCL03,Independent Opticians,1106,29.57,13.92,1120,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Poland,MCL03,Optical Chains,1642,27.74,13.67,1605,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Poland,MCL03,Online Retailers,466,26.54,13.94,486,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Poland,MCL06,Independent Opticians,593,52.93,26.03,637,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Poland,MCL06,Optical Chains,865,49.54,26.48,902,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Poland,MCL06,Online Retailers,255,47.1,25.47,270,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Poland,MML30,Independent Opticians,361,43.98,22.01,372,44.44,Myopia Management Lenses,30
+2025-04-01,Poland,MML30,Optical Chains,530,41.58,21.97,536,42.22,Myopia Management Lenses,30
+2025-04-01,Poland,MML30,Online Retailers,155,40.13,22.4,162,40.0,Myopia Management Lenses,30
+2025-04-01,Czechia,DCL30,Independent Opticians,1141,25.43,12.35,1146,25.25,Daily Contact Lenses,30
+2025-04-01,Czechia,DCL30,Optical Chains,1626,24.11,11.84,1624,23.99,Daily Contact Lenses,30
+2025-04-01,Czechia,DCL30,Online Retailers,473,22.93,11.84,487,22.72,Daily Contact Lenses,30
+2025-04-01,Czechia,MCL03,Independent Opticians,647,29.26,13.84,633,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Czechia,MCL03,Optical Chains,877,27.82,13.87,906,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Czechia,MCL03,Online Retailers,256,26.46,13.87,264,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Czechia,MCL06,Independent Opticians,354,52.31,25.64,349,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Czechia,MCL06,Optical Chains,508,48.93,25.69,509,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Czechia,MCL06,Online Retailers,152,47.62,26.43,150,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Czechia,MML30,Independent Opticians,212,44.37,21.83,212,44.44,Myopia Management Lenses,30
+2025-04-01,Czechia,MML30,Optical Chains,293,42.05,21.52,296,42.22,Myopia Management Lenses,30
+2025-04-01,Czechia,MML30,Online Retailers,85,39.97,21.52,88,40.0,Myopia Management Lenses,30
+2025-04-01,Slovakia,DCL30,Independent Opticians,577,24.82,11.76,563,25.25,Daily Contact Lenses,30
+2025-04-01,Slovakia,DCL30,Optical Chains,797,23.73,12.23,780,23.99,Daily Contact Lenses,30
+2025-04-01,Slovakia,DCL30,Online Retailers,225,22.39,11.77,235,22.72,Daily Contact Lenses,30
+2025-04-01,Slovakia,MCL03,Independent Opticians,288,29.11,14.18,298,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovakia,MCL03,Optical Chains,422,27.89,13.99,425,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovakia,MCL03,Online Retailers,130,25.87,13.66,127,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovakia,MCL06,Independent Opticians,179,52.48,26.19,168,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovakia,MCL06,Optical Chains,235,49.03,25.99,241,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovakia,MCL06,Online Retailers,74,47.67,26.23,72,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovakia,MML30,Independent Opticians,105,43.97,21.92,101,44.44,Myopia Management Lenses,30
+2025-04-01,Slovakia,MML30,Optical Chains,140,42.1,22.56,145,42.22,Myopia Management Lenses,30
+2025-04-01,Slovakia,MML30,Online Retailers,44,39.4,22.58,43,40.0,Myopia Management Lenses,30
+2025-04-01,Hungary,DCL30,Independent Opticians,818,24.94,12.18,855,25.25,Daily Contact Lenses,30
+2025-04-01,Hungary,DCL30,Optical Chains,1207,23.87,12.07,1231,23.99,Daily Contact Lenses,30
+2025-04-01,Hungary,DCL30,Online Retailers,357,22.74,11.88,375,22.72,Daily Contact Lenses,30
+2025-04-01,Hungary,MCL03,Independent Opticians,458,28.75,14.25,476,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Hungary,MCL03,Optical Chains,648,27.82,13.76,659,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Hungary,MCL03,Online Retailers,206,25.87,13.75,199,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Hungary,MCL06,Independent Opticians,266,52.97,25.66,263,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Hungary,MCL06,Optical Chains,390,49.51,25.59,377,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Hungary,MCL06,Online Retailers,111,46.5,25.83,114,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Hungary,MML30,Independent Opticians,152,44.07,21.49,156,44.44,Myopia Management Lenses,30
+2025-04-01,Hungary,MML30,Optical Chains,217,42.59,22.02,220,42.22,Myopia Management Lenses,30
+2025-04-01,Hungary,MML30,Online Retailers,64,39.89,22.44,67,40.0,Myopia Management Lenses,30
+2025-04-01,Slovenia,DCL30,Independent Opticians,375,25.23,11.8,370,25.25,Daily Contact Lenses,30
+2025-04-01,Slovenia,DCL30,Optical Chains,546,23.77,11.89,519,23.99,Daily Contact Lenses,30
+2025-04-01,Slovenia,DCL30,Online Retailers,151,22.31,12.35,160,22.72,Daily Contact Lenses,30
+2025-04-01,Slovenia,MCL03,Independent Opticians,188,28.91,14.06,198,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovenia,MCL03,Optical Chains,270,27.49,13.99,293,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovenia,MCL03,Online Retailers,81,25.9,13.93,85,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-04-01,Slovenia,MCL06,Independent Opticians,113,52.4,25.97,116,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovenia,MCL06,Optical Chains,167,49.51,26.66,166,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovenia,MCL06,Online Retailers,48,46.95,25.51,50,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-04-01,Slovenia,MML30,Independent Opticians,66,44.2,22.12,68,44.44,Myopia Management Lenses,30
+2025-04-01,Slovenia,MML30,Optical Chains,99,41.59,22.3,97,42.22,Myopia Management Lenses,30
+2025-04-01,Slovenia,MML30,Online Retailers,30,40.18,22.26,29,40.0,Myopia Management Lenses,30
+2025-05-01,Poland,DCL30,Independent Opticians,1975,25.37,11.76,2122,25.25,Daily Contact Lenses,30
+2025-05-01,Poland,DCL30,Optical Chains,2880,23.71,12.17,2954,23.99,Daily Contact Lenses,30
+2025-05-01,Poland,DCL30,Online Retailers,942,22.53,12.33,901,22.72,Daily Contact Lenses,30
+2025-05-01,Poland,MCL03,Independent Opticians,1174,29.08,13.99,1145,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Poland,MCL03,Optical Chains,1699,27.85,13.91,1659,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Poland,MCL03,Online Retailers,503,26.54,14.41,490,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Poland,MCL06,Independent Opticians,636,52.2,26.39,646,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Poland,MCL06,Optical Chains,920,49.68,26.44,932,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Poland,MCL06,Online Retailers,282,47.2,25.46,275,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Poland,MML30,Independent Opticians,387,44.0,21.61,376,44.44,Myopia Management Lenses,30
+2025-05-01,Poland,MML30,Optical Chains,544,41.57,22.51,545,42.22,Myopia Management Lenses,30
+2025-05-01,Poland,MML30,Online Retailers,152,40.3,21.78,163,40.0,Myopia Management Lenses,30
+2025-05-01,Czechia,DCL30,Independent Opticians,1229,25.32,11.93,1163,25.25,Daily Contact Lenses,30
+2025-05-01,Czechia,DCL30,Optical Chains,1632,23.74,11.74,1670,23.99,Daily Contact Lenses,30
+2025-05-01,Czechia,DCL30,Online Retailers,472,22.92,11.93,501,22.72,Daily Contact Lenses,30
+2025-05-01,Czechia,MCL03,Independent Opticians,645,29.55,13.9,637,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Czechia,MCL03,Optical Chains,913,28.01,13.6,911,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Czechia,MCL03,Online Retailers,276,26.5,14.03,277,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Czechia,MCL06,Independent Opticians,372,52.54,26.68,360,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Czechia,MCL06,Optical Chains,489,49.53,25.82,528,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Czechia,MCL06,Online Retailers,162,46.91,26.11,158,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Czechia,MML30,Independent Opticians,218,44.86,22.19,213,44.44,Myopia Management Lenses,30
+2025-05-01,Czechia,MML30,Optical Chains,293,41.99,21.66,303,42.22,Myopia Management Lenses,30
+2025-05-01,Czechia,MML30,Online Retailers,92,39.8,21.35,92,40.0,Myopia Management Lenses,30
+2025-05-01,Slovakia,DCL30,Independent Opticians,589,24.96,12.23,574,25.25,Daily Contact Lenses,30
+2025-05-01,Slovakia,DCL30,Optical Chains,795,23.59,12.17,814,23.99,Daily Contact Lenses,30
+2025-05-01,Slovakia,DCL30,Online Retailers,246,22.89,12.1,246,22.72,Daily Contact Lenses,30
+2025-05-01,Slovakia,MCL03,Independent Opticians,315,29.15,14.35,309,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovakia,MCL03,Optical Chains,454,27.84,14.22,444,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovakia,MCL03,Online Retailers,131,25.85,13.84,131,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovakia,MCL06,Independent Opticians,176,52.49,25.61,177,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovakia,MCL06,Optical Chains,249,49.98,26.11,247,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovakia,MCL06,Online Retailers,74,46.51,25.23,76,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovakia,MML30,Independent Opticians,98,44.16,21.65,104,44.44,Myopia Management Lenses,30
+2025-05-01,Slovakia,MML30,Optical Chains,145,41.97,21.45,145,42.22,Myopia Management Lenses,30
+2025-05-01,Slovakia,MML30,Online Retailers,43,39.41,22.3,44,40.0,Myopia Management Lenses,30
+2025-05-01,Hungary,DCL30,Independent Opticians,843,25.26,12.32,867,25.25,Daily Contact Lenses,30
+2025-05-01,Hungary,DCL30,Optical Chains,1177,24.01,11.8,1270,23.99,Daily Contact Lenses,30
+2025-05-01,Hungary,DCL30,Online Retailers,374,22.81,12.15,371,22.72,Daily Contact Lenses,30
+2025-05-01,Hungary,MCL03,Independent Opticians,481,28.9,13.82,489,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Hungary,MCL03,Optical Chains,715,28.04,13.74,677,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Hungary,MCL03,Online Retailers,206,26.33,13.87,210,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Hungary,MCL06,Independent Opticians,266,52.85,25.26,276,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Hungary,MCL06,Optical Chains,362,49.08,26.44,391,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Hungary,MCL06,Online Retailers,110,46.58,26.19,118,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Hungary,MML30,Independent Opticians,154,44.31,22.08,162,44.44,Myopia Management Lenses,30
+2025-05-01,Hungary,MML30,Optical Chains,225,41.41,22.45,233,42.22,Myopia Management Lenses,30
+2025-05-01,Hungary,MML30,Online Retailers,65,40.12,21.79,68,40.0,Myopia Management Lenses,30
+2025-05-01,Slovenia,DCL30,Independent Opticians,390,24.9,12.21,379,25.25,Daily Contact Lenses,30
+2025-05-01,Slovenia,DCL30,Optical Chains,504,24.12,12.17,531,23.99,Daily Contact Lenses,30
+2025-05-01,Slovenia,DCL30,Online Retailers,162,22.5,12.03,163,22.72,Daily Contact Lenses,30
+2025-05-01,Slovenia,MCL03,Independent Opticians,209,29.41,14.0,203,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovenia,MCL03,Optical Chains,285,27.45,14.05,295,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovenia,MCL03,Online Retailers,88,26.39,14.13,89,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-05-01,Slovenia,MCL06,Independent Opticians,119,51.55,25.3,117,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovenia,MCL06,Optical Chains,171,49.4,25.58,167,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovenia,MCL06,Online Retailers,48,46.89,26.56,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-05-01,Slovenia,MML30,Independent Opticians,70,44.7,22.28,69,44.44,Myopia Management Lenses,30
+2025-05-01,Slovenia,MML30,Optical Chains,102,42.16,22.57,98,42.22,Myopia Management Lenses,30
+2025-05-01,Slovenia,MML30,Online Retailers,28,39.25,22.6,30,40.0,Myopia Management Lenses,30
+2025-06-01,Poland,DCL30,Independent Opticians,2125,25.14,11.69,2224,25.25,Daily Contact Lenses,30
+2025-06-01,Poland,DCL30,Optical Chains,3234,23.82,11.72,3076,23.99,Daily Contact Lenses,30
+2025-06-01,Poland,DCL30,Online Retailers,898,22.35,12.01,923,22.72,Daily Contact Lenses,30
+2025-06-01,Poland,MCL03,Independent Opticians,1137,28.95,14.06,1173,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Poland,MCL03,Optical Chains,1771,27.57,13.86,1715,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Poland,MCL03,Online Retailers,518,26.12,14.18,510,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Poland,MCL06,Independent Opticians,659,51.79,26.16,683,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Poland,MCL06,Optical Chains,1007,49.94,25.5,972,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Poland,MCL06,Online Retailers,298,46.41,25.5,288,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Poland,MML30,Independent Opticians,397,43.73,22.38,404,44.44,Myopia Management Lenses,30
+2025-06-01,Poland,MML30,Optical Chains,584,42.54,22.58,574,42.22,Myopia Management Lenses,30
+2025-06-01,Poland,MML30,Online Retailers,171,39.57,22.3,169,40.0,Myopia Management Lenses,30
+2025-06-01,Czechia,DCL30,Independent Opticians,1224,25.27,11.85,1218,25.25,Daily Contact Lenses,30
+2025-06-01,Czechia,DCL30,Optical Chains,1690,24.1,11.65,1736,23.99,Daily Contact Lenses,30
+2025-06-01,Czechia,DCL30,Online Retailers,526,22.75,12.06,518,22.72,Daily Contact Lenses,30
+2025-06-01,Czechia,MCL03,Independent Opticians,623,28.93,14.06,659,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Czechia,MCL03,Optical Chains,972,27.8,14.18,971,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Czechia,MCL03,Online Retailers,294,26.29,14.01,286,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Czechia,MCL06,Independent Opticians,361,52.95,26.75,377,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Czechia,MCL06,Optical Chains,523,48.94,25.48,546,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Czechia,MCL06,Online Retailers,155,46.92,26.25,163,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Czechia,MML30,Independent Opticians,208,44.81,21.55,227,44.44,Myopia Management Lenses,30
+2025-06-01,Czechia,MML30,Optical Chains,309,41.96,21.35,322,42.22,Myopia Management Lenses,30
+2025-06-01,Czechia,MML30,Online Retailers,94,40.38,22.59,95,40.0,Myopia Management Lenses,30
+2025-06-01,Slovakia,DCL30,Independent Opticians,605,25.28,11.82,587,25.25,Daily Contact Lenses,30
+2025-06-01,Slovakia,DCL30,Optical Chains,866,23.73,11.7,860,23.99,Daily Contact Lenses,30
+2025-06-01,Slovakia,DCL30,Online Retailers,253,22.94,12.26,255,22.72,Daily Contact Lenses,30
+2025-06-01,Slovakia,MCL03,Independent Opticians,309,29.19,13.73,328,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovakia,MCL03,Optical Chains,469,27.28,14.13,453,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovakia,MCL03,Online Retailers,130,26.55,14.1,140,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovakia,MCL06,Independent Opticians,186,52.05,25.76,183,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovakia,MCL06,Optical Chains,252,49.92,25.34,257,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovakia,MCL06,Online Retailers,82,47.16,26.77,78,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovakia,MML30,Independent Opticians,104,44.51,21.34,108,44.44,Myopia Management Lenses,30
+2025-06-01,Slovakia,MML30,Optical Chains,148,42.36,22.29,150,42.22,Myopia Management Lenses,30
+2025-06-01,Slovakia,MML30,Online Retailers,48,40.39,21.88,46,40.0,Myopia Management Lenses,30
+2025-06-01,Hungary,DCL30,Independent Opticians,884,25.29,12.11,930,25.25,Daily Contact Lenses,30
+2025-06-01,Hungary,DCL30,Optical Chains,1361,24.22,12.03,1301,23.99,Daily Contact Lenses,30
+2025-06-01,Hungary,DCL30,Online Retailers,367,22.29,12.2,393,22.72,Daily Contact Lenses,30
+2025-06-01,Hungary,MCL03,Independent Opticians,524,29.41,13.58,500,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Hungary,MCL03,Optical Chains,738,28.05,13.89,710,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Hungary,MCL03,Online Retailers,210,26.14,13.62,218,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Hungary,MCL06,Independent Opticians,292,52.24,25.69,287,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Hungary,MCL06,Optical Chains,421,48.96,26.65,399,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Hungary,MCL06,Online Retailers,126,46.65,26.65,124,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Hungary,MML30,Independent Opticians,159,43.88,21.98,170,44.44,Myopia Management Lenses,30
+2025-06-01,Hungary,MML30,Optical Chains,223,42.37,21.95,236,42.22,Myopia Management Lenses,30
+2025-06-01,Hungary,MML30,Online Retailers,70,40.14,22.64,73,40.0,Myopia Management Lenses,30
+2025-06-01,Slovenia,DCL30,Independent Opticians,412,24.8,11.91,387,25.25,Daily Contact Lenses,30
+2025-06-01,Slovenia,DCL30,Optical Chains,555,24.17,11.91,574,23.99,Daily Contact Lenses,30
+2025-06-01,Slovenia,DCL30,Online Retailers,165,22.94,12.22,170,22.72,Daily Contact Lenses,30
+2025-06-01,Slovenia,MCL03,Independent Opticians,209,29.53,14.02,216,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovenia,MCL03,Optical Chains,308,27.8,13.67,302,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovenia,MCL03,Online Retailers,95,26.54,13.92,93,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-06-01,Slovenia,MCL06,Independent Opticians,125,52.36,25.35,119,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovenia,MCL06,Optical Chains,162,50.04,26.0,172,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovenia,MCL06,Online Retailers,51,46.46,25.25,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-06-01,Slovenia,MML30,Independent Opticians,67,44.87,21.89,72,44.44,Myopia Management Lenses,30
+2025-06-01,Slovenia,MML30,Optical Chains,99,41.71,21.49,101,42.22,Myopia Management Lenses,30
+2025-06-01,Slovenia,MML30,Online Retailers,29,40.21,21.34,31,40.0,Myopia Management Lenses,30
+2025-07-01,Poland,DCL30,Independent Opticians,2039,24.83,12.15,2167,25.25,Daily Contact Lenses,30
+2025-07-01,Poland,DCL30,Optical Chains,3121,24.02,11.77,3020,23.99,Daily Contact Lenses,30
+2025-07-01,Poland,DCL30,Online Retailers,892,22.29,11.76,905,22.72,Daily Contact Lenses,30
+2025-07-01,Poland,MCL03,Independent Opticians,1135,29.12,13.64,1154,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Poland,MCL03,Optical Chains,1683,27.33,14.22,1685,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Poland,MCL03,Online Retailers,496,26.19,14.04,510,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Poland,MCL06,Independent Opticians,637,51.79,26.4,659,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Poland,MCL06,Optical Chains,902,49.09,25.54,964,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Poland,MCL06,Online Retailers,267,46.86,25.31,280,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Poland,MML30,Independent Opticians,409,44.63,22.2,396,44.44,Myopia Management Lenses,30
+2025-07-01,Poland,MML30,Optical Chains,554,42.16,22.2,569,42.22,Myopia Management Lenses,30
+2025-07-01,Poland,MML30,Online Retailers,166,40.18,21.9,170,40.0,Myopia Management Lenses,30
+2025-07-01,Czechia,DCL30,Independent Opticians,1197,25.27,11.67,1216,25.25,Daily Contact Lenses,30
+2025-07-01,Czechia,DCL30,Optical Chains,1752,23.6,12.24,1746,23.99,Daily Contact Lenses,30
+2025-07-01,Czechia,DCL30,Online Retailers,541,22.92,12.12,507,22.72,Daily Contact Lenses,30
+2025-07-01,Czechia,MCL03,Independent Opticians,632,29.28,14.1,650,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Czechia,MCL03,Optical Chains,876,27.94,13.88,926,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Czechia,MCL03,Online Retailers,280,26.29,14.1,282,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Czechia,MCL06,Independent Opticians,378,51.73,26.1,376,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Czechia,MCL06,Optical Chains,523,50.15,26.48,535,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Czechia,MCL06,Online Retailers,154,46.84,25.81,162,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Czechia,MML30,Independent Opticians,218,44.5,22.25,216,44.44,Myopia Management Lenses,30
+2025-07-01,Czechia,MML30,Optical Chains,319,41.92,21.36,316,42.22,Myopia Management Lenses,30
+2025-07-01,Czechia,MML30,Online Retailers,93,39.69,22.39,93,40.0,Myopia Management Lenses,30
+2025-07-01,Slovakia,DCL30,Independent Opticians,608,25.13,11.8,576,25.25,Daily Contact Lenses,30
+2025-07-01,Slovakia,DCL30,Optical Chains,832,23.53,12.2,838,23.99,Daily Contact Lenses,30
+2025-07-01,Slovakia,DCL30,Online Retailers,247,22.82,12.01,254,22.72,Daily Contact Lenses,30
+2025-07-01,Slovakia,MCL03,Independent Opticians,299,28.88,14.36,319,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovakia,MCL03,Optical Chains,451,27.86,14.28,445,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovakia,MCL03,Online Retailers,128,26.49,14.42,137,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovakia,MCL06,Independent Opticians,169,52.58,26.01,176,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovakia,MCL06,Optical Chains,264,49.96,26.3,261,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovakia,MCL06,Online Retailers,80,47.69,25.66,78,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovakia,MML30,Independent Opticians,105,44.65,22.08,104,44.44,Myopia Management Lenses,30
+2025-07-01,Slovakia,MML30,Optical Chains,145,41.84,21.72,149,42.22,Myopia Management Lenses,30
+2025-07-01,Slovakia,MML30,Online Retailers,43,39.78,22.39,45,40.0,Myopia Management Lenses,30
+2025-07-01,Hungary,DCL30,Independent Opticians,919,24.75,12.23,922,25.25,Daily Contact Lenses,30
+2025-07-01,Hungary,DCL30,Optical Chains,1204,23.55,11.98,1290,23.99,Daily Contact Lenses,30
+2025-07-01,Hungary,DCL30,Online Retailers,390,22.64,11.67,392,22.72,Daily Contact Lenses,30
+2025-07-01,Hungary,MCL03,Independent Opticians,486,29.35,13.7,496,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Hungary,MCL03,Optical Chains,734,27.79,14.4,707,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Hungary,MCL03,Online Retailers,216,26.24,14.39,208,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Hungary,MCL06,Independent Opticians,273,52.76,26.58,285,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Hungary,MCL06,Optical Chains,403,49.41,26.53,396,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Hungary,MCL06,Online Retailers,113,46.64,26.76,120,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Hungary,MML30,Independent Opticians,154,43.68,22.04,166,44.44,Myopia Management Lenses,30
+2025-07-01,Hungary,MML30,Optical Chains,240,42.37,22.33,236,42.22,Myopia Management Lenses,30
+2025-07-01,Hungary,MML30,Online Retailers,71,40.33,21.61,72,40.0,Myopia Management Lenses,30
+2025-07-01,Slovenia,DCL30,Independent Opticians,376,24.89,12.01,382,25.25,Daily Contact Lenses,30
+2025-07-01,Slovenia,DCL30,Optical Chains,561,23.99,11.7,554,23.99,Daily Contact Lenses,30
+2025-07-01,Slovenia,DCL30,Online Retailers,172,22.42,11.74,166,22.72,Daily Contact Lenses,30
+2025-07-01,Slovenia,MCL03,Independent Opticians,202,28.94,13.71,211,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovenia,MCL03,Optical Chains,299,27.52,13.73,297,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovenia,MCL03,Online Retailers,85,26.23,14.42,89,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-07-01,Slovenia,MCL06,Independent Opticians,116,51.63,25.4,119,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovenia,MCL06,Optical Chains,165,50.17,26.39,170,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovenia,MCL06,Online Retailers,51,46.79,25.9,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-07-01,Slovenia,MML30,Independent Opticians,73,44.64,22.44,71,44.44,Myopia Management Lenses,30
+2025-07-01,Slovenia,MML30,Optical Chains,95,42.55,22.04,101,42.22,Myopia Management Lenses,30
+2025-07-01,Slovenia,MML30,Online Retailers,29,39.92,22.13,30,40.0,Myopia Management Lenses,30
+2025-08-01,Poland,DCL30,Independent Opticians,1865,25.33,12.19,1971,25.25,Daily Contact Lenses,30
+2025-08-01,Poland,DCL30,Optical Chains,2657,23.62,12.04,2793,23.99,Daily Contact Lenses,30
+2025-08-01,Poland,DCL30,Online Retailers,830,22.55,12.23,851,22.72,Daily Contact Lenses,30
+2025-08-01,Poland,MCL03,Independent Opticians,1037,28.78,14.42,1071,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Poland,MCL03,Optical Chains,1592,27.45,14.21,1513,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Poland,MCL03,Online Retailers,457,26.45,14.35,461,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Poland,MCL06,Independent Opticians,591,51.9,25.78,611,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Poland,MCL06,Optical Chains,866,49.76,26.29,864,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Poland,MCL06,Online Retailers,253,47.73,26.37,263,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Poland,MML30,Independent Opticians,369,44.81,21.35,361,44.44,Myopia Management Lenses,30
+2025-08-01,Poland,MML30,Optical Chains,480,41.79,22.39,518,42.22,Myopia Management Lenses,30
+2025-08-01,Poland,MML30,Online Retailers,155,40.3,21.53,155,40.0,Myopia Management Lenses,30
+2025-08-01,Czechia,DCL30,Independent Opticians,1034,25.34,12.13,1114,25.25,Daily Contact Lenses,30
+2025-08-01,Czechia,DCL30,Optical Chains,1551,23.78,12.19,1571,23.99,Daily Contact Lenses,30
+2025-08-01,Czechia,DCL30,Online Retailers,471,22.84,12.18,480,22.72,Daily Contact Lenses,30
+2025-08-01,Czechia,MCL03,Independent Opticians,571,29.02,14.18,605,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Czechia,MCL03,Optical Chains,885,27.79,13.89,861,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Czechia,MCL03,Online Retailers,255,25.92,14.3,260,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Czechia,MCL06,Independent Opticians,350,52.51,25.67,340,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Czechia,MCL06,Optical Chains,472,48.99,25.38,489,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Czechia,MCL06,Online Retailers,145,47.15,26.64,148,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Czechia,MML30,Independent Opticians,191,44.8,21.99,204,44.44,Myopia Management Lenses,30
+2025-08-01,Czechia,MML30,Optical Chains,291,41.42,21.79,293,42.22,Myopia Management Lenses,30
+2025-08-01,Czechia,MML30,Online Retailers,82,40.07,21.39,86,40.0,Myopia Management Lenses,30
+2025-08-01,Slovakia,DCL30,Independent Opticians,533,25.18,11.69,534,25.25,Daily Contact Lenses,30
+2025-08-01,Slovakia,DCL30,Optical Chains,769,23.84,11.91,772,23.99,Daily Contact Lenses,30
+2025-08-01,Slovakia,DCL30,Online Retailers,224,22.69,11.78,227,22.72,Daily Contact Lenses,30
+2025-08-01,Slovakia,MCL03,Independent Opticians,300,29.45,14.24,295,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovakia,MCL03,Optical Chains,436,27.82,14.05,416,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovakia,MCL03,Online Retailers,128,26.19,13.66,123,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovakia,MCL06,Independent Opticians,157,51.79,26.08,162,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovakia,MCL06,Optical Chains,224,49.52,25.62,239,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovakia,MCL06,Online Retailers,68,46.81,25.79,69,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovakia,MML30,Independent Opticians,95,43.92,22.32,96,44.44,Myopia Management Lenses,30
+2025-08-01,Slovakia,MML30,Optical Chains,140,41.56,21.64,138,42.22,Myopia Management Lenses,30
+2025-08-01,Slovakia,MML30,Online Retailers,43,40.31,21.6,41,40.0,Myopia Management Lenses,30
+2025-08-01,Hungary,DCL30,Independent Opticians,835,25.19,11.96,824,25.25,Daily Contact Lenses,30
+2025-08-01,Hungary,DCL30,Optical Chains,1245,23.7,11.96,1198,23.99,Daily Contact Lenses,30
+2025-08-01,Hungary,DCL30,Online Retailers,364,22.49,12.35,349,22.72,Daily Contact Lenses,30
+2025-08-01,Hungary,MCL03,Independent Opticians,445,29.16,13.77,459,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Hungary,MCL03,Optical Chains,604,27.56,13.69,657,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Hungary,MCL03,Online Retailers,202,26.45,13.98,193,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Hungary,MCL06,Independent Opticians,261,52.68,25.55,253,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Hungary,MCL06,Optical Chains,350,49.48,26.41,368,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Hungary,MCL06,Online Retailers,105,46.69,25.75,108,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Hungary,MML30,Independent Opticians,148,44.71,22.46,150,44.44,Myopia Management Lenses,30
+2025-08-01,Hungary,MML30,Optical Chains,209,42.27,21.46,220,42.22,Myopia Management Lenses,30
+2025-08-01,Hungary,MML30,Online Retailers,64,39.96,21.71,66,40.0,Myopia Management Lenses,30
+2025-08-01,Slovenia,DCL30,Independent Opticians,363,24.88,12.04,360,25.25,Daily Contact Lenses,30
+2025-08-01,Slovenia,DCL30,Optical Chains,496,23.53,12.28,505,23.99,Daily Contact Lenses,30
+2025-08-01,Slovenia,DCL30,Online Retailers,147,22.71,12.3,154,22.72,Daily Contact Lenses,30
+2025-08-01,Slovenia,MCL03,Independent Opticians,184,29.46,14.23,196,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovenia,MCL03,Optical Chains,276,27.84,14.11,276,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovenia,MCL03,Online Retailers,80,26.1,14.33,84,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-08-01,Slovenia,MCL06,Independent Opticians,104,52.09,26.04,108,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovenia,MCL06,Optical Chains,151,49.25,25.3,155,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovenia,MCL06,Online Retailers,45,46.34,26.24,47,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-08-01,Slovenia,MML30,Independent Opticians,66,44.57,22.1,64,44.44,Myopia Management Lenses,30
+2025-08-01,Slovenia,MML30,Optical Chains,91,41.67,21.83,91,42.22,Myopia Management Lenses,30
+2025-08-01,Slovenia,MML30,Online Retailers,27,40.09,22.16,28,40.0,Myopia Management Lenses,30
+2025-09-01,Poland,DCL30,Independent Opticians,2268,25.36,11.67,2211,25.25,Daily Contact Lenses,30
+2025-09-01,Poland,DCL30,Optical Chains,3191,23.53,11.88,3105,23.99,Daily Contact Lenses,30
+2025-09-01,Poland,DCL30,Online Retailers,925,22.55,11.81,942,22.72,Daily Contact Lenses,30
+2025-09-01,Poland,MCL03,Independent Opticians,1211,29.5,14.23,1206,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Poland,MCL03,Optical Chains,1742,27.64,13.59,1666,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Poland,MCL03,Online Retailers,485,26.03,13.98,506,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Poland,MCL06,Independent Opticians,687,51.63,25.95,667,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Poland,MCL06,Optical Chains,958,50.36,25.54,942,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Poland,MCL06,Online Retailers,270,47.24,26.55,290,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Poland,MML30,Independent Opticians,371,44.88,21.37,393,44.44,Myopia Management Lenses,30
+2025-09-01,Poland,MML30,Optical Chains,575,42.4,21.87,563,42.22,Myopia Management Lenses,30
+2025-09-01,Poland,MML30,Online Retailers,163,39.71,22.14,167,40.0,Myopia Management Lenses,30
+2025-09-01,Czechia,DCL30,Independent Opticians,1255,25.37,11.71,1199,25.25,Daily Contact Lenses,30
+2025-09-01,Czechia,DCL30,Optical Chains,1758,24.01,11.87,1763,23.99,Daily Contact Lenses,30
+2025-09-01,Czechia,DCL30,Online Retailers,541,22.78,12.11,511,22.72,Daily Contact Lenses,30
+2025-09-01,Czechia,MCL03,Independent Opticians,660,29.49,14.04,655,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Czechia,MCL03,Optical Chains,988,28.02,13.93,939,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Czechia,MCL03,Online Retailers,265,26.03,14.42,284,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Czechia,MCL06,Independent Opticians,380,51.98,25.28,377,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Czechia,MCL06,Optical Chains,522,49.15,25.77,536,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Czechia,MCL06,Online Retailers,159,46.78,26.56,158,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Czechia,MML30,Independent Opticians,220,44.7,21.8,219,44.44,Myopia Management Lenses,30
+2025-09-01,Czechia,MML30,Optical Chains,318,41.55,22.47,320,42.22,Myopia Management Lenses,30
+2025-09-01,Czechia,MML30,Online Retailers,90,39.97,22.5,95,40.0,Myopia Management Lenses,30
+2025-09-01,Slovakia,DCL30,Independent Opticians,580,25.45,12.14,589,25.25,Daily Contact Lenses,30
+2025-09-01,Slovakia,DCL30,Optical Chains,849,23.99,12.29,842,23.99,Daily Contact Lenses,30
+2025-09-01,Slovakia,DCL30,Online Retailers,239,22.38,12.06,254,22.72,Daily Contact Lenses,30
+2025-09-01,Slovakia,MCL03,Independent Opticians,300,29.32,13.99,314,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovakia,MCL03,Optical Chains,469,28.03,13.94,454,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovakia,MCL03,Online Retailers,133,26.0,14.23,137,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovakia,MCL06,Independent Opticians,174,52.11,26.37,180,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovakia,MCL06,Optical Chains,249,49.03,26.15,262,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovakia,MCL06,Online Retailers,81,46.72,26.57,78,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovakia,MML30,Independent Opticians,107,43.89,21.63,108,44.44,Myopia Management Lenses,30
+2025-09-01,Slovakia,MML30,Optical Chains,158,42.52,22.34,154,42.22,Myopia Management Lenses,30
+2025-09-01,Slovakia,MML30,Online Retailers,47,39.67,21.66,46,40.0,Myopia Management Lenses,30
+2025-09-01,Hungary,DCL30,Independent Opticians,942,24.89,12.08,926,25.25,Daily Contact Lenses,30
+2025-09-01,Hungary,DCL30,Optical Chains,1225,23.63,11.78,1306,23.99,Daily Contact Lenses,30
+2025-09-01,Hungary,DCL30,Online Retailers,369,22.67,12.22,396,22.72,Daily Contact Lenses,30
+2025-09-01,Hungary,MCL03,Independent Opticians,516,28.95,13.65,494,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Hungary,MCL03,Optical Chains,721,27.77,14.02,710,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Hungary,MCL03,Online Retailers,218,26.13,14.41,213,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Hungary,MCL06,Independent Opticians,280,53.01,26.62,277,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Hungary,MCL06,Optical Chains,388,49.87,25.48,401,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Hungary,MCL06,Online Retailers,119,47.03,25.65,123,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Hungary,MML30,Independent Opticians,173,44.42,21.99,166,44.44,Myopia Management Lenses,30
+2025-09-01,Hungary,MML30,Optical Chains,244,41.67,21.43,234,42.22,Myopia Management Lenses,30
+2025-09-01,Hungary,MML30,Online Retailers,69,39.97,22.18,71,40.0,Myopia Management Lenses,30
+2025-09-01,Slovenia,DCL30,Independent Opticians,387,25.18,11.91,386,25.25,Daily Contact Lenses,30
+2025-09-01,Slovenia,DCL30,Optical Chains,561,24.03,12.17,547,23.99,Daily Contact Lenses,30
+2025-09-01,Slovenia,DCL30,Online Retailers,166,22.44,12.35,170,22.72,Daily Contact Lenses,30
+2025-09-01,Slovenia,MCL03,Independent Opticians,208,28.97,14.02,213,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovenia,MCL03,Optical Chains,304,27.34,13.83,302,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovenia,MCL03,Online Retailers,91,26.29,14.01,92,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-09-01,Slovenia,MCL06,Independent Opticians,118,51.9,26.47,118,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovenia,MCL06,Optical Chains,163,49.16,26.67,171,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovenia,MCL06,Online Retailers,52,47.44,26.14,52,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-09-01,Slovenia,MML30,Independent Opticians,73,44.08,22.56,71,44.44,Myopia Management Lenses,30
+2025-09-01,Slovenia,MML30,Optical Chains,96,41.97,22.51,103,42.22,Myopia Management Lenses,30
+2025-09-01,Slovenia,MML30,Online Retailers,31,39.49,21.39,31,40.0,Myopia Management Lenses,30
+2025-10-01,Poland,DCL30,Independent Opticians,2047,25.04,11.71,2092,25.25,Daily Contact Lenses,30
+2025-10-01,Poland,DCL30,Optical Chains,2960,24.11,12.03,3023,23.99,Daily Contact Lenses,30
+2025-10-01,Poland,DCL30,Online Retailers,904,22.85,11.67,912,22.72,Daily Contact Lenses,30
+2025-10-01,Poland,MCL03,Independent Opticians,1093,28.97,14.11,1152,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Poland,MCL03,Optical Chains,1584,28.05,13.79,1662,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Poland,MCL03,Online Retailers,488,26.44,14.29,495,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Poland,MCL06,Independent Opticians,660,51.59,26.73,657,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Poland,MCL06,Optical Chains,892,49.37,25.65,910,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Poland,MCL06,Online Retailers,272,47.62,25.77,280,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Poland,MML30,Independent Opticians,366,43.88,21.41,380,44.44,Myopia Management Lenses,30
+2025-10-01,Poland,MML30,Optical Chains,527,41.85,22.42,545,42.22,Myopia Management Lenses,30
+2025-10-01,Poland,MML30,Online Retailers,159,40.17,21.61,164,40.0,Myopia Management Lenses,30
+2025-10-01,Czechia,DCL30,Independent Opticians,1157,25.07,11.75,1195,25.25,Daily Contact Lenses,30
+2025-10-01,Czechia,DCL30,Optical Chains,1568,24.1,12.23,1708,23.99,Daily Contact Lenses,30
+2025-10-01,Czechia,DCL30,Online Retailers,489,22.85,11.65,498,22.72,Daily Contact Lenses,30
+2025-10-01,Czechia,MCL03,Independent Opticians,655,29.55,14.41,646,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Czechia,MCL03,Optical Chains,884,27.65,13.96,923,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Czechia,MCL03,Online Retailers,283,26.28,13.63,272,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Czechia,MCL06,Independent Opticians,351,51.9,25.24,357,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Czechia,MCL06,Optical Chains,527,50.02,26.01,508,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Czechia,MCL06,Online Retailers,160,47.45,26.28,157,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Czechia,MML30,Independent Opticians,218,43.84,22.64,213,44.44,Myopia Management Lenses,30
+2025-10-01,Czechia,MML30,Optical Chains,319,41.45,21.39,311,42.22,Myopia Management Lenses,30
+2025-10-01,Czechia,MML30,Online Retailers,93,40.02,21.85,91,40.0,Myopia Management Lenses,30
+2025-10-01,Slovakia,DCL30,Independent Opticians,586,24.91,12.3,576,25.25,Daily Contact Lenses,30
+2025-10-01,Slovakia,DCL30,Optical Chains,771,23.93,12.14,805,23.99,Daily Contact Lenses,30
+2025-10-01,Slovakia,DCL30,Online Retailers,254,22.46,11.64,245,22.72,Daily Contact Lenses,30
+2025-10-01,Slovakia,MCL03,Independent Opticians,320,29.12,14.16,303,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovakia,MCL03,Optical Chains,417,27.71,13.99,442,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovakia,MCL03,Online Retailers,131,26.22,14.28,134,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovakia,MCL06,Independent Opticians,176,52.31,25.93,178,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovakia,MCL06,Optical Chains,253,49.46,25.3,253,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovakia,MCL06,Online Retailers,70,46.53,25.65,74,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovakia,MML30,Independent Opticians,103,44.68,22.07,102,44.44,Myopia Management Lenses,30
+2025-10-01,Slovakia,MML30,Optical Chains,144,42.46,21.79,144,42.22,Myopia Management Lenses,30
+2025-10-01,Slovakia,MML30,Online Retailers,41,40.39,21.65,43,40.0,Myopia Management Lenses,30
+2025-10-01,Hungary,DCL30,Independent Opticians,863,24.79,11.75,886,25.25,Daily Contact Lenses,30
+2025-10-01,Hungary,DCL30,Optical Chains,1287,24.09,11.9,1267,23.99,Daily Contact Lenses,30
+2025-10-01,Hungary,DCL30,Online Retailers,388,22.41,11.93,381,22.72,Daily Contact Lenses,30
+2025-10-01,Hungary,MCL03,Independent Opticians,503,29.17,13.89,487,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Hungary,MCL03,Optical Chains,663,27.28,13.69,692,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Hungary,MCL03,Online Retailers,192,25.95,14.27,208,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Hungary,MCL06,Independent Opticians,275,51.86,26.71,267,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Hungary,MCL06,Optical Chains,390,49.14,25.73,384,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Hungary,MCL06,Online Retailers,111,47.19,25.84,117,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Hungary,MML30,Independent Opticians,161,43.9,21.81,162,44.44,Myopia Management Lenses,30
+2025-10-01,Hungary,MML30,Optical Chains,228,41.6,22.37,224,42.22,Myopia Management Lenses,30
+2025-10-01,Hungary,MML30,Online Retailers,67,39.34,22.57,69,40.0,Myopia Management Lenses,30
+2025-10-01,Slovenia,DCL30,Independent Opticians,365,25.21,11.86,380,25.25,Daily Contact Lenses,30
+2025-10-01,Slovenia,DCL30,Optical Chains,541,23.82,12.24,528,23.99,Daily Contact Lenses,30
+2025-10-01,Slovenia,DCL30,Online Retailers,157,22.64,11.81,161,22.72,Daily Contact Lenses,30
+2025-10-01,Slovenia,MCL03,Independent Opticians,194,28.91,13.87,209,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovenia,MCL03,Optical Chains,302,27.96,13.82,296,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovenia,MCL03,Online Retailers,83,25.99,13.65,87,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-10-01,Slovenia,MCL06,Independent Opticians,121,52.44,25.71,118,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovenia,MCL06,Optical Chains,160,50.28,26.1,165,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovenia,MCL06,Online Retailers,51,47.37,25.23,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-10-01,Slovenia,MML30,Independent Opticians,69,44.72,21.67,68,44.44,Myopia Management Lenses,30
+2025-10-01,Slovenia,MML30,Optical Chains,92,42.44,21.47,98,42.22,Myopia Management Lenses,30
+2025-10-01,Slovenia,MML30,Online Retailers,29,39.44,21.7,29,40.0,Myopia Management Lenses,30
+2025-11-01,Poland,DCL30,Independent Opticians,2237,24.75,11.68,2205,25.25,Daily Contact Lenses,30
+2025-11-01,Poland,DCL30,Optical Chains,3273,23.81,11.9,3228,23.99,Daily Contact Lenses,30
+2025-11-01,Poland,DCL30,Online Retailers,910,22.75,11.68,942,22.72,Daily Contact Lenses,30
+2025-11-01,Poland,MCL03,Independent Opticians,1261,28.83,13.73,1194,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Poland,MCL03,Optical Chains,1689,27.57,14.05,1723,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Poland,MCL03,Online Retailers,531,26.07,13.84,525,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Poland,MCL06,Independent Opticians,649,51.64,26.28,696,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Poland,MCL06,Optical Chains,961,48.92,26.38,1002,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Poland,MCL06,Online Retailers,304,47.62,26.0,292,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Poland,MML30,Independent Opticians,402,44.84,21.37,403,44.44,Myopia Management Lenses,30
+2025-11-01,Poland,MML30,Optical Chains,591,42.52,21.67,570,42.22,Myopia Management Lenses,30
+2025-11-01,Poland,MML30,Online Retailers,162,40.34,22.14,174,40.0,Myopia Management Lenses,30
+2025-11-01,Czechia,DCL30,Independent Opticians,1178,25.4,12.23,1271,25.25,Daily Contact Lenses,30
+2025-11-01,Czechia,DCL30,Optical Chains,1683,23.52,12.19,1795,23.99,Daily Contact Lenses,30
+2025-11-01,Czechia,DCL30,Online Retailers,544,22.51,11.66,536,22.72,Daily Contact Lenses,30
+2025-11-01,Czechia,MCL03,Independent Opticians,703,28.95,14.3,677,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Czechia,MCL03,Optical Chains,979,28.04,14.12,987,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Czechia,MCL03,Online Retailers,280,26.24,14.39,291,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Czechia,MCL06,Independent Opticians,378,52.49,26.38,380,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Czechia,MCL06,Optical Chains,527,49.44,25.6,547,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Czechia,MCL06,Online Retailers,169,47.64,25.73,162,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Czechia,MML30,Independent Opticians,224,44.85,22.44,224,44.44,Myopia Management Lenses,30
+2025-11-01,Czechia,MML30,Optical Chains,339,42.13,22.65,317,42.22,Myopia Management Lenses,30
+2025-11-01,Czechia,MML30,Online Retailers,95,39.55,22.39,97,40.0,Myopia Management Lenses,30
+2025-11-01,Slovakia,DCL30,Independent Opticians,588,24.93,12.29,604,25.25,Daily Contact Lenses,30
+2025-11-01,Slovakia,DCL30,Optical Chains,896,23.7,11.93,853,23.99,Daily Contact Lenses,30
+2025-11-01,Slovakia,DCL30,Online Retailers,262,22.91,11.83,257,22.72,Daily Contact Lenses,30
+2025-11-01,Slovakia,MCL03,Independent Opticians,314,28.91,14.24,334,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovakia,MCL03,Optical Chains,467,28.0,13.59,473,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovakia,MCL03,Online Retailers,134,25.97,13.87,141,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovakia,MCL06,Independent Opticians,181,52.4,26.51,184,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovakia,MCL06,Optical Chains,257,49.68,26.14,270,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovakia,MCL06,Online Retailers,75,47.09,26.63,79,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovakia,MML30,Independent Opticians,104,44.38,21.49,108,44.44,Myopia Management Lenses,30
+2025-11-01,Slovakia,MML30,Optical Chains,157,42.48,22.57,159,42.22,Myopia Management Lenses,30
+2025-11-01,Slovakia,MML30,Online Retailers,47,39.83,22.06,47,40.0,Myopia Management Lenses,30
+2025-11-01,Hungary,DCL30,Independent Opticians,939,25.23,12.3,944,25.25,Daily Contact Lenses,30
+2025-11-01,Hungary,DCL30,Optical Chains,1268,23.86,11.75,1340,23.99,Daily Contact Lenses,30
+2025-11-01,Hungary,DCL30,Online Retailers,407,22.87,11.83,403,22.72,Daily Contact Lenses,30
+2025-11-01,Hungary,MCL03,Independent Opticians,484,29.11,14.28,506,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Hungary,MCL03,Optical Chains,685,27.98,13.82,721,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Hungary,MCL03,Online Retailers,223,26.36,13.59,217,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Hungary,MCL06,Independent Opticians,294,52.13,26.18,285,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Hungary,MCL06,Optical Chains,397,49.6,26.56,419,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Hungary,MCL06,Online Retailers,125,46.38,25.25,123,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Hungary,MML30,Independent Opticians,164,43.98,21.72,170,44.44,Myopia Management Lenses,30
+2025-11-01,Hungary,MML30,Optical Chains,240,41.91,21.73,246,42.22,Myopia Management Lenses,30
+2025-11-01,Hungary,MML30,Online Retailers,68,39.91,22.11,74,40.0,Myopia Management Lenses,30
+2025-11-01,Slovenia,DCL30,Independent Opticians,401,24.75,12.01,400,25.25,Daily Contact Lenses,30
+2025-11-01,Slovenia,DCL30,Optical Chains,551,24.07,11.84,572,23.99,Daily Contact Lenses,30
+2025-11-01,Slovenia,DCL30,Online Retailers,169,22.49,12.02,175,22.72,Daily Contact Lenses,30
+2025-11-01,Slovenia,MCL03,Independent Opticians,228,28.8,13.91,220,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovenia,MCL03,Optical Chains,303,27.72,14.17,316,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovenia,MCL03,Online Retailers,98,25.95,13.65,95,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-11-01,Slovenia,MCL06,Independent Opticians,130,52.6,26.77,125,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovenia,MCL06,Optical Chains,172,49.26,25.53,175,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovenia,MCL06,Online Retailers,55,47.3,26.44,53,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-11-01,Slovenia,MML30,Independent Opticians,72,44.88,22.09,72,44.44,Myopia Management Lenses,30
+2025-11-01,Slovenia,MML30,Optical Chains,105,42.01,22.51,105,42.22,Myopia Management Lenses,30
+2025-11-01,Slovenia,MML30,Online Retailers,32,39.21,22.13,32,40.0,Myopia Management Lenses,30
+2025-12-01,Poland,DCL30,Independent Opticians,1981,24.87,11.65,2110,25.25,Daily Contact Lenses,30
+2025-12-01,Poland,DCL30,Optical Chains,3081,23.74,12.24,3005,23.99,Daily Contact Lenses,30
+2025-12-01,Poland,DCL30,Online Retailers,876,22.62,11.81,887,22.72,Daily Contact Lenses,30
+2025-12-01,Poland,MCL03,Independent Opticians,1075,29.37,13.68,1172,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Poland,MCL03,Optical Chains,1599,27.71,14.39,1617,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Poland,MCL03,Online Retailers,461,26.46,13.64,484,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Poland,MCL06,Independent Opticians,644,51.78,25.77,645,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Poland,MCL06,Optical Chains,909,49.27,25.75,915,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Poland,MCL06,Online Retailers,292,46.69,25.65,279,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Poland,MML30,Independent Opticians,389,44.05,21.53,384,44.44,Myopia Management Lenses,30
+2025-12-01,Poland,MML30,Optical Chains,565,42.1,22.04,544,42.22,Myopia Management Lenses,30
+2025-12-01,Poland,MML30,Online Retailers,172,39.51,22.18,161,40.0,Myopia Management Lenses,30
+2025-12-01,Czechia,DCL30,Independent Opticians,1214,25.38,12.3,1163,25.25,Daily Contact Lenses,30
+2025-12-01,Czechia,DCL30,Optical Chains,1769,23.55,12.35,1679,23.99,Daily Contact Lenses,30
+2025-12-01,Czechia,DCL30,Online Retailers,475,22.42,11.72,497,22.72,Daily Contact Lenses,30
+2025-12-01,Czechia,MCL03,Independent Opticians,660,29.3,13.84,649,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Czechia,MCL03,Optical Chains,878,27.34,13.81,910,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Czechia,MCL03,Online Retailers,276,26.29,14.06,274,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Czechia,MCL06,Independent Opticians,366,52.84,26.12,364,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Czechia,MCL06,Optical Chains,540,49.55,25.95,520,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Czechia,MCL06,Online Retailers,152,46.84,26.46,153,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Czechia,MML30,Independent Opticians,213,44.44,21.8,211,44.44,Myopia Management Lenses,30
+2025-12-01,Czechia,MML30,Optical Chains,313,42.48,21.53,311,42.22,Myopia Management Lenses,30
+2025-12-01,Czechia,MML30,Online Retailers,93,39.22,22.35,90,40.0,Myopia Management Lenses,30
+2025-12-01,Slovakia,DCL30,Independent Opticians,555,24.96,12.03,570,25.25,Daily Contact Lenses,30
+2025-12-01,Slovakia,DCL30,Optical Chains,789,23.53,12.01,813,23.99,Daily Contact Lenses,30
+2025-12-01,Slovakia,DCL30,Online Retailers,240,22.37,11.86,242,22.72,Daily Contact Lenses,30
+2025-12-01,Slovakia,MCL03,Independent Opticians,312,29.14,14.2,310,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovakia,MCL03,Optical Chains,428,27.84,14.26,449,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovakia,MCL03,Online Retailers,130,26.03,13.71,135,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovakia,MCL06,Independent Opticians,172,52.96,25.23,174,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovakia,MCL06,Optical Chains,245,49.74,25.59,250,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovakia,MCL06,Online Retailers,73,46.64,26.66,75,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovakia,MML30,Independent Opticians,107,44.7,21.43,103,44.44,Myopia Management Lenses,30
+2025-12-01,Slovakia,MML30,Optical Chains,145,42.06,21.9,149,42.22,Myopia Management Lenses,30
+2025-12-01,Slovakia,MML30,Online Retailers,44,39.87,22.51,44,40.0,Myopia Management Lenses,30
+2025-12-01,Hungary,DCL30,Independent Opticians,855,24.86,11.68,880,25.25,Daily Contact Lenses,30
+2025-12-01,Hungary,DCL30,Optical Chains,1320,24.16,12.24,1287,23.99,Daily Contact Lenses,30
+2025-12-01,Hungary,DCL30,Online Retailers,392,22.89,12.16,373,22.72,Daily Contact Lenses,30
+2025-12-01,Hungary,MCL03,Independent Opticians,459,29.5,14.05,482,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Hungary,MCL03,Optical Chains,714,27.73,13.8,696,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Hungary,MCL03,Online Retailers,204,26.48,14.21,204,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Hungary,MCL06,Independent Opticians,260,51.7,26.43,269,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Hungary,MCL06,Optical Chains,406,49.12,26.34,385,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Hungary,MCL06,Online Retailers,120,47.29,26.05,119,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Hungary,MML30,Independent Opticians,160,44.59,21.72,158,44.44,Myopia Management Lenses,30
+2025-12-01,Hungary,MML30,Optical Chains,229,42.58,21.53,227,42.22,Myopia Management Lenses,30
+2025-12-01,Hungary,MML30,Online Retailers,65,39.69,21.55,68,40.0,Myopia Management Lenses,30
+2025-12-01,Slovenia,DCL30,Independent Opticians,360,24.8,12.3,374,25.25,Daily Contact Lenses,30
+2025-12-01,Slovenia,DCL30,Optical Chains,529,23.79,11.73,545,23.99,Daily Contact Lenses,30
+2025-12-01,Slovenia,DCL30,Online Retailers,166,22.42,11.88,161,22.72,Daily Contact Lenses,30
+2025-12-01,Slovenia,MCL03,Independent Opticians,212,29.29,13.92,208,29.29,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovenia,MCL03,Optical Chains,293,27.81,13.69,297,27.83,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovenia,MCL03,Online Retailers,90,25.86,13.69,90,26.36,Monthly Contact Lenses - 3 Pack,3
+2025-12-01,Slovenia,MCL06,Independent Opticians,117,52.51,26.56,115,52.52,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovenia,MCL06,Optical Chains,157,50.01,26.58,170,49.89,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovenia,MCL06,Online Retailers,51,47.3,26.52,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2025-12-01,Slovenia,MML30,Independent Opticians,70,44.88,22.14,68,44.44,Myopia Management Lenses,30
+2025-12-01,Slovenia,MML30,Optical Chains,96,41.96,21.76,100,42.22,Myopia Management Lenses,30
+2025-12-01,Slovenia,MML30,Online Retailers,28,40.18,22.19,30,40.0,Myopia Management Lenses,30
+2026-01-01,Poland,DCL30,Independent Opticians,2042,25.04,12.3,1931,25.25,Daily Contact Lenses,30
+2026-01-01,Poland,DCL30,Optical Chains,2709,24.07,12.23,2833,23.99,Daily Contact Lenses,30
+2026-01-01,Poland,DCL30,Online Retailers,844,22.81,11.79,834,22.72,Daily Contact Lenses,30
+2026-01-01,Poland,MCL03,Independent Opticians,1024,29.37,13.81,1068,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Poland,MCL03,Optical Chains,1530,27.58,13.74,1549,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Poland,MCL03,Online Retailers,425,26.07,13.83,453,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Poland,MCL06,Independent Opticians,566,52.03,25.3,610,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Poland,MCL06,Optical Chains,887,49.0,25.84,855,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Poland,MCL06,Online Retailers,270,47.23,26.31,261,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Poland,MML30,Independent Opticians,353,43.92,21.35,356,44.44,Myopia Management Lenses,30
+2026-01-01,Poland,MML30,Optical Chains,484,42.32,22.23,501,42.22,Myopia Management Lenses,30
+2026-01-01,Poland,MML30,Online Retailers,150,40.04,22.09,151,40.0,Myopia Management Lenses,30
+2026-01-01,Czechia,DCL30,Independent Opticians,1032,24.75,11.93,1084,25.25,Daily Contact Lenses,30
+2026-01-01,Czechia,DCL30,Optical Chains,1456,24.1,12.01,1534,23.99,Daily Contact Lenses,30
+2026-01-01,Czechia,DCL30,Online Retailers,486,22.91,11.83,459,22.72,Daily Contact Lenses,30
+2026-01-01,Czechia,MCL03,Independent Opticians,575,28.95,13.75,592,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Czechia,MCL03,Optical Chains,862,27.94,14.15,835,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Czechia,MCL03,Online Retailers,262,26.13,14.22,252,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Czechia,MCL06,Independent Opticians,341,52.8,26.14,341,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Czechia,MCL06,Optical Chains,468,49.45,25.92,486,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Czechia,MCL06,Online Retailers,140,47.2,26.06,146,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Czechia,MML30,Independent Opticians,187,43.84,21.61,197,44.44,Myopia Management Lenses,30
+2026-01-01,Czechia,MML30,Optical Chains,289,41.61,22.63,288,42.22,Myopia Management Lenses,30
+2026-01-01,Czechia,MML30,Online Retailers,88,39.81,21.52,85,40.0,Myopia Management Lenses,30
+2026-01-01,Slovakia,DCL30,Independent Opticians,548,25.39,12.08,519,25.25,Daily Contact Lenses,30
+2026-01-01,Slovakia,DCL30,Optical Chains,738,23.78,12.34,742,23.99,Daily Contact Lenses,30
+2026-01-01,Slovakia,DCL30,Online Retailers,234,22.94,11.96,227,22.72,Daily Contact Lenses,30
+2026-01-01,Slovakia,MCL03,Independent Opticians,297,28.83,13.94,283,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovakia,MCL03,Optical Chains,427,27.97,14.26,410,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovakia,MCL03,Online Retailers,128,25.88,13.71,126,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovakia,MCL06,Independent Opticians,161,51.6,25.54,160,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovakia,MCL06,Optical Chains,232,48.98,26.54,228,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovakia,MCL06,Online Retailers,70,46.89,25.43,71,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovakia,MML30,Independent Opticians,93,44.17,22.23,96,44.44,Myopia Management Lenses,30
+2026-01-01,Slovakia,MML30,Optical Chains,143,42.07,22.21,135,42.22,Myopia Management Lenses,30
+2026-01-01,Slovakia,MML30,Online Retailers,38,39.25,22.59,42,40.0,Myopia Management Lenses,30
+2026-01-01,Hungary,DCL30,Independent Opticians,791,25.36,11.99,832,25.25,Daily Contact Lenses,30
+2026-01-01,Hungary,DCL30,Optical Chains,1226,23.82,11.8,1172,23.99,Daily Contact Lenses,30
+2026-01-01,Hungary,DCL30,Online Retailers,328,22.9,12.04,353,22.72,Daily Contact Lenses,30
+2026-01-01,Hungary,MCL03,Independent Opticians,426,29.57,14.2,443,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Hungary,MCL03,Optical Chains,650,28.0,14.17,627,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Hungary,MCL03,Online Retailers,185,26.1,14.2,192,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Hungary,MCL06,Independent Opticians,242,51.58,26.38,251,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Hungary,MCL06,Optical Chains,365,49.09,26.43,364,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Hungary,MCL06,Online Retailers,105,47.39,26.12,110,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Hungary,MML30,Independent Opticians,141,44.38,22.25,146,44.44,Myopia Management Lenses,30
+2026-01-01,Hungary,MML30,Optical Chains,212,42.52,21.82,214,42.22,Myopia Management Lenses,30
+2026-01-01,Hungary,MML30,Online Retailers,66,39.64,21.6,63,40.0,Myopia Management Lenses,30
+2026-01-01,Slovenia,DCL30,Independent Opticians,366,25.1,12.01,356,25.25,Daily Contact Lenses,30
+2026-01-01,Slovenia,DCL30,Optical Chains,508,23.62,11.85,497,23.99,Daily Contact Lenses,30
+2026-01-01,Slovenia,DCL30,Online Retailers,143,22.92,12.18,151,22.72,Daily Contact Lenses,30
+2026-01-01,Slovenia,MCL03,Independent Opticians,191,29.53,13.67,192,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovenia,MCL03,Optical Chains,269,27.96,13.84,272,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovenia,MCL03,Online Retailers,80,26.28,14.01,83,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-01-01,Slovenia,MCL06,Independent Opticians,102,51.6,25.58,109,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovenia,MCL06,Optical Chains,151,48.93,26.64,155,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovenia,MCL06,Online Retailers,44,46.35,25.47,47,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-01-01,Slovenia,MML30,Independent Opticians,60,43.71,21.77,65,44.44,Myopia Management Lenses,30
+2026-01-01,Slovenia,MML30,Optical Chains,95,41.94,22.56,91,42.22,Myopia Management Lenses,30
+2026-01-01,Slovenia,MML30,Online Retailers,29,39.7,21.96,27,40.0,Myopia Management Lenses,30
+2026-02-01,Poland,DCL30,Independent Opticians,1796,25.42,11.76,1858,25.25,Daily Contact Lenses,30
+2026-02-01,Poland,DCL30,Optical Chains,2680,23.96,11.8,2739,23.99,Daily Contact Lenses,30
+2026-02-01,Poland,DCL30,Online Retailers,826,22.57,12.15,813,22.72,Daily Contact Lenses,30
+2026-02-01,Poland,MCL03,Independent Opticians,1001,28.81,14.0,1030,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Poland,MCL03,Optical Chains,1445,27.28,13.94,1452,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Poland,MCL03,Online Retailers,452,26.61,14.33,450,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Poland,MCL06,Independent Opticians,607,52.19,26.56,583,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Poland,MCL06,Optical Chains,841,49.61,26.12,843,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Poland,MCL06,Online Retailers,254,47.69,26.44,247,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Poland,MML30,Independent Opticians,326,44.75,21.37,351,44.44,Myopia Management Lenses,30
+2026-02-01,Poland,MML30,Optical Chains,489,42.45,22.09,486,42.22,Myopia Management Lenses,30
+2026-02-01,Poland,MML30,Online Retailers,144,39.29,21.93,146,40.0,Myopia Management Lenses,30
+2026-02-01,Czechia,DCL30,Independent Opticians,1047,25.28,11.81,1076,25.25,Daily Contact Lenses,30
+2026-02-01,Czechia,DCL30,Optical Chains,1453,23.73,11.79,1541,23.99,Daily Contact Lenses,30
+2026-02-01,Czechia,DCL30,Online Retailers,449,22.53,12.16,450,22.72,Daily Contact Lenses,30
+2026-02-01,Czechia,MCL03,Independent Opticians,555,29.0,13.94,578,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Czechia,MCL03,Optical Chains,796,27.29,13.58,835,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Czechia,MCL03,Online Retailers,252,26.28,13.71,252,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Czechia,MCL06,Independent Opticians,309,52.69,26.62,326,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Czechia,MCL06,Optical Chains,453,49.58,26.42,469,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Czechia,MCL06,Online Retailers,137,46.9,25.6,142,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Czechia,MML30,Independent Opticians,183,44.65,21.41,195,44.44,Myopia Management Lenses,30
+2026-02-01,Czechia,MML30,Optical Chains,262,41.77,22.1,279,42.22,Myopia Management Lenses,30
+2026-02-01,Czechia,MML30,Online Retailers,82,40.09,22.0,83,40.0,Myopia Management Lenses,30
+2026-02-01,Slovakia,DCL30,Independent Opticians,505,25.01,11.91,503,25.25,Daily Contact Lenses,30
+2026-02-01,Slovakia,DCL30,Optical Chains,682,23.68,11.84,743,23.99,Daily Contact Lenses,30
+2026-02-01,Slovakia,DCL30,Online Retailers,212,22.67,11.73,222,22.72,Daily Contact Lenses,30
+2026-02-01,Slovakia,MCL03,Independent Opticians,279,29.55,14.13,282,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovakia,MCL03,Optical Chains,412,27.74,13.74,392,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovakia,MCL03,Online Retailers,119,26.6,14.26,118,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovakia,MCL06,Independent Opticians,165,52.25,25.47,160,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovakia,MCL06,Optical Chains,211,49.42,26.16,222,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovakia,MCL06,Online Retailers,67,46.9,25.31,69,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovakia,MML30,Independent Opticians,91,44.41,22.55,93,44.44,Myopia Management Lenses,30
+2026-02-01,Slovakia,MML30,Optical Chains,137,41.52,22.38,134,42.22,Myopia Management Lenses,30
+2026-02-01,Slovakia,MML30,Online Retailers,41,39.27,22.37,40,40.0,Myopia Management Lenses,30
+2026-02-01,Hungary,DCL30,Independent Opticians,785,24.87,12.08,792,25.25,Daily Contact Lenses,30
+2026-02-01,Hungary,DCL30,Optical Chains,1112,24.13,11.8,1129,23.99,Daily Contact Lenses,30
+2026-02-01,Hungary,DCL30,Online Retailers,343,22.83,12.25,343,22.72,Daily Contact Lenses,30
+2026-02-01,Hungary,MCL03,Independent Opticians,409,29.13,13.93,435,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Hungary,MCL03,Optical Chains,581,27.72,13.72,618,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Hungary,MCL03,Online Retailers,193,26.32,13.99,187,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Hungary,MCL06,Independent Opticians,250,52.19,25.38,250,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Hungary,MCL06,Optical Chains,337,49.2,25.92,351,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Hungary,MCL06,Online Retailers,106,47.39,26.17,104,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Hungary,MML30,Independent Opticians,136,44.64,22.61,144,44.44,Myopia Management Lenses,30
+2026-02-01,Hungary,MML30,Optical Chains,202,42.47,22.01,206,42.22,Myopia Management Lenses,30
+2026-02-01,Hungary,MML30,Online Retailers,62,39.23,21.46,61,40.0,Myopia Management Lenses,30
+2026-02-01,Slovenia,DCL30,Independent Opticians,346,25.46,11.75,336,25.25,Daily Contact Lenses,30
+2026-02-01,Slovenia,DCL30,Optical Chains,488,23.59,11.65,491,23.99,Daily Contact Lenses,30
+2026-02-01,Slovenia,DCL30,Online Retailers,139,22.75,11.86,145,22.72,Daily Contact Lenses,30
+2026-02-01,Slovenia,MCL03,Independent Opticians,194,29.56,13.98,189,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovenia,MCL03,Optical Chains,273,28.0,13.88,263,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovenia,MCL03,Online Retailers,76,26.26,14.2,78,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-02-01,Slovenia,MCL06,Independent Opticians,101,51.58,25.44,106,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovenia,MCL06,Optical Chains,157,49.63,26.02,153,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovenia,MCL06,Online Retailers,43,46.84,26.48,45,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-02-01,Slovenia,MML30,Independent Opticians,64,43.77,21.92,61,44.44,Myopia Management Lenses,30
+2026-02-01,Slovenia,MML30,Optical Chains,92,41.83,22.0,87,42.22,Myopia Management Lenses,30
+2026-02-01,Slovenia,MML30,Online Retailers,27,39.35,22.6,27,40.0,Myopia Management Lenses,30
+2026-03-01,Poland,DCL30,Independent Opticians,2184,24.83,11.97,2087,25.25,Daily Contact Lenses,30
+2026-03-01,Poland,DCL30,Optical Chains,2827,23.83,12.01,2956,23.99,Daily Contact Lenses,30
+2026-03-01,Poland,DCL30,Online Retailers,898,22.9,12.35,879,22.72,Daily Contact Lenses,30
+2026-03-01,Poland,MCL03,Independent Opticians,1088,28.76,13.92,1139,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Poland,MCL03,Optical Chains,1632,27.49,13.9,1658,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Poland,MCL03,Online Retailers,504,26.56,13.89,491,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Poland,MCL06,Independent Opticians,603,51.96,25.81,646,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Poland,MCL06,Optical Chains,948,49.85,26.34,908,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Poland,MCL06,Online Retailers,275,47.47,25.32,274,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Poland,MML30,Independent Opticians,375,43.62,21.8,377,44.44,Myopia Management Lenses,30
+2026-03-01,Poland,MML30,Optical Chains,508,41.64,21.56,548,42.22,Myopia Management Lenses,30
+2026-03-01,Poland,MML30,Online Retailers,158,40.03,21.38,165,40.0,Myopia Management Lenses,30
+2026-03-01,Czechia,DCL30,Independent Opticians,1197,24.87,12.36,1189,25.25,Daily Contact Lenses,30
+2026-03-01,Czechia,DCL30,Optical Chains,1579,23.76,12.34,1704,23.99,Daily Contact Lenses,30
+2026-03-01,Czechia,DCL30,Online Retailers,469,22.94,11.8,511,22.72,Daily Contact Lenses,30
+2026-03-01,Czechia,MCL03,Independent Opticians,601,28.78,14.03,650,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Czechia,MCL03,Optical Chains,900,28.0,14.23,896,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Czechia,MCL03,Online Retailers,275,26.0,14.12,270,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Czechia,MCL06,Independent Opticians,339,51.69,25.69,359,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Czechia,MCL06,Optical Chains,527,50.25,26.75,518,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Czechia,MCL06,Online Retailers,158,46.96,25.76,152,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Czechia,MML30,Independent Opticians,201,44.26,21.92,216,44.44,Myopia Management Lenses,30
+2026-03-01,Czechia,MML30,Optical Chains,314,41.5,21.85,305,42.22,Myopia Management Lenses,30
+2026-03-01,Czechia,MML30,Online Retailers,90,39.53,22.37,91,40.0,Myopia Management Lenses,30
+2026-03-01,Slovakia,DCL30,Independent Opticians,526,25.09,12.15,557,25.25,Daily Contact Lenses,30
+2026-03-01,Slovakia,DCL30,Optical Chains,789,24.12,12.05,798,23.99,Daily Contact Lenses,30
+2026-03-01,Slovakia,DCL30,Online Retailers,244,22.33,11.82,238,22.72,Daily Contact Lenses,30
+2026-03-01,Slovakia,MCL03,Independent Opticians,306,28.88,14.06,312,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovakia,MCL03,Optical Chains,444,28.08,14.39,441,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovakia,MCL03,Online Retailers,124,26.59,14.25,133,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovakia,MCL06,Independent Opticians,180,52.84,26.7,173,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovakia,MCL06,Optical Chains,254,49.65,25.43,248,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovakia,MCL06,Online Retailers,76,46.96,26.72,74,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovakia,MML30,Independent Opticians,106,43.84,21.35,104,44.44,Myopia Management Lenses,30
+2026-03-01,Slovakia,MML30,Optical Chains,143,42.45,21.45,148,42.22,Myopia Management Lenses,30
+2026-03-01,Slovakia,MML30,Online Retailers,43,39.81,21.62,43,40.0,Myopia Management Lenses,30
+2026-03-01,Hungary,DCL30,Independent Opticians,818,24.93,12.21,893,25.25,Daily Contact Lenses,30
+2026-03-01,Hungary,DCL30,Optical Chains,1193,24.05,12.35,1235,23.99,Daily Contact Lenses,30
+2026-03-01,Hungary,DCL30,Online Retailers,379,22.32,12.28,382,22.72,Daily Contact Lenses,30
+2026-03-01,Hungary,MCL03,Independent Opticians,478,29.43,14.1,471,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Hungary,MCL03,Optical Chains,665,27.46,14.1,677,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Hungary,MCL03,Online Retailers,201,26.37,13.78,208,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Hungary,MCL06,Independent Opticians,277,52.15,26.31,268,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Hungary,MCL06,Optical Chains,395,49.55,26.38,386,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Hungary,MCL06,Online Retailers,116,47.65,26.04,116,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Hungary,MML30,Independent Opticians,160,44.17,21.86,158,44.44,Myopia Management Lenses,30
+2026-03-01,Hungary,MML30,Optical Chains,237,42.07,21.8,230,42.22,Myopia Management Lenses,30
+2026-03-01,Hungary,MML30,Online Retailers,64,39.66,21.61,69,40.0,Myopia Management Lenses,30
+2026-03-01,Slovenia,DCL30,Independent Opticians,383,24.96,12.15,382,25.25,Daily Contact Lenses,30
+2026-03-01,Slovenia,DCL30,Optical Chains,553,23.76,12.06,534,23.99,Daily Contact Lenses,30
+2026-03-01,Slovenia,DCL30,Online Retailers,168,22.78,12.35,161,22.72,Daily Contact Lenses,30
+2026-03-01,Slovenia,MCL03,Independent Opticians,200,29.28,13.84,203,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovenia,MCL03,Optical Chains,288,27.32,13.89,290,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovenia,MCL03,Online Retailers,88,26.55,14.13,87,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-03-01,Slovenia,MCL06,Independent Opticians,115,51.63,25.32,118,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovenia,MCL06,Optical Chains,173,49.22,26.21,169,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovenia,MCL06,Online Retailers,48,47.22,26.7,50,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-03-01,Slovenia,MML30,Independent Opticians,64,44.08,22.6,68,44.44,Myopia Management Lenses,30
+2026-03-01,Slovenia,MML30,Optical Chains,99,41.61,21.58,98,42.22,Myopia Management Lenses,30
+2026-03-01,Slovenia,MML30,Online Retailers,31,39.86,21.64,29,40.0,Myopia Management Lenses,30
+2026-04-01,Poland,DCL30,Independent Opticians,2242,25.01,12.11,2142,25.25,Daily Contact Lenses,30
+2026-04-01,Poland,DCL30,Optical Chains,2856,24.11,12.16,3047,23.99,Daily Contact Lenses,30
+2026-04-01,Poland,DCL30,Online Retailers,854,22.93,12.31,903,22.72,Daily Contact Lenses,30
+2026-04-01,Poland,MCL03,Independent Opticians,1138,28.72,14.34,1149,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Poland,MCL03,Optical Chains,1658,27.43,14.14,1697,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Poland,MCL03,Online Retailers,488,25.85,14.07,500,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Poland,MCL06,Independent Opticians,618,52.93,26.58,673,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Poland,MCL06,Optical Chains,955,50.13,26.75,932,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Poland,MCL06,Online Retailers,278,47.21,26.15,284,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Poland,MML30,Independent Opticians,393,44.73,22.04,384,44.44,Myopia Management Lenses,30
+2026-04-01,Poland,MML30,Optical Chains,520,41.84,22.45,550,42.22,Myopia Management Lenses,30
+2026-04-01,Poland,MML30,Online Retailers,168,40.09,21.57,164,40.0,Myopia Management Lenses,30
+2026-04-01,Czechia,DCL30,Independent Opticians,1214,25.11,12.07,1179,25.25,Daily Contact Lenses,30
+2026-04-01,Czechia,DCL30,Optical Chains,1770,23.81,11.78,1739,23.99,Daily Contact Lenses,30
+2026-04-01,Czechia,DCL30,Online Retailers,532,22.59,12.15,510,22.72,Daily Contact Lenses,30
+2026-04-01,Czechia,MCL03,Independent Opticians,622,29.19,13.75,656,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Czechia,MCL03,Optical Chains,905,27.43,14.02,932,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Czechia,MCL03,Online Retailers,290,25.9,14.42,279,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Czechia,MCL06,Independent Opticians,372,51.79,26.3,371,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Czechia,MCL06,Optical Chains,499,50.18,25.4,522,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Czechia,MCL06,Online Retailers,156,47.35,25.52,162,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Czechia,MML30,Independent Opticians,221,44.17,22.65,221,44.44,Myopia Management Lenses,30
+2026-04-01,Czechia,MML30,Optical Chains,307,42.09,22.53,314,42.22,Myopia Management Lenses,30
+2026-04-01,Czechia,MML30,Online Retailers,96,39.69,22.14,93,40.0,Myopia Management Lenses,30
+2026-04-01,Slovakia,DCL30,Independent Opticians,569,24.87,11.9,569,25.25,Daily Contact Lenses,30
+2026-04-01,Slovakia,DCL30,Optical Chains,837,23.65,12.11,839,23.99,Daily Contact Lenses,30
+2026-04-01,Slovakia,DCL30,Online Retailers,253,22.69,11.7,246,22.72,Daily Contact Lenses,30
+2026-04-01,Slovakia,MCL03,Independent Opticians,308,29.0,14.11,309,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovakia,MCL03,Optical Chains,433,28.02,14.07,447,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovakia,MCL03,Online Retailers,131,26.35,14.07,137,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovakia,MCL06,Independent Opticians,175,52.65,26.18,179,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovakia,MCL06,Optical Chains,268,50.29,25.34,258,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovakia,MCL06,Online Retailers,78,46.52,25.77,77,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovakia,MML30,Independent Opticians,108,43.65,21.62,104,44.44,Myopia Management Lenses,30
+2026-04-01,Slovakia,MML30,Optical Chains,141,42.17,21.62,153,42.22,Myopia Management Lenses,30
+2026-04-01,Slovakia,MML30,Online Retailers,47,40.22,21.85,45,40.0,Myopia Management Lenses,30
+2026-04-01,Hungary,DCL30,Independent Opticians,851,25.36,11.93,903,25.25,Daily Contact Lenses,30
+2026-04-01,Hungary,DCL30,Optical Chains,1215,23.99,12.07,1258,23.99,Daily Contact Lenses,30
+2026-04-01,Hungary,DCL30,Online Retailers,382,22.42,12.03,393,22.72,Daily Contact Lenses,30
+2026-04-01,Hungary,MCL03,Independent Opticians,487,29.21,14.24,486,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Hungary,MCL03,Optical Chains,661,27.9,13.87,688,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Hungary,MCL03,Online Retailers,214,25.85,13.93,210,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Hungary,MCL06,Independent Opticians,277,52.56,26.64,274,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Hungary,MCL06,Optical Chains,385,49.43,26.0,391,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Hungary,MCL06,Online Retailers,123,46.74,26.22,120,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Hungary,MML30,Independent Opticians,167,44.63,22.03,163,44.44,Myopia Management Lenses,30
+2026-04-01,Hungary,MML30,Optical Chains,243,41.71,22.19,237,42.22,Myopia Management Lenses,30
+2026-04-01,Hungary,MML30,Online Retailers,67,39.24,21.5,69,40.0,Myopia Management Lenses,30
+2026-04-01,Slovenia,DCL30,Independent Opticians,400,24.94,11.96,388,25.25,Daily Contact Lenses,30
+2026-04-01,Slovenia,DCL30,Optical Chains,540,23.77,11.97,549,23.99,Daily Contact Lenses,30
+2026-04-01,Slovenia,DCL30,Online Retailers,159,22.65,11.89,166,22.72,Daily Contact Lenses,30
+2026-04-01,Slovenia,MCL03,Independent Opticians,199,28.89,13.76,211,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovenia,MCL03,Optical Chains,281,27.72,14.21,300,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovenia,MCL03,Online Retailers,92,26.16,14.4,92,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-04-01,Slovenia,MCL06,Independent Opticians,123,51.75,25.85,118,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovenia,MCL06,Optical Chains,166,50.09,25.45,168,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovenia,MCL06,Online Retailers,53,46.97,26.27,51,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-04-01,Slovenia,MML30,Independent Opticians,70,44.61,22.65,71,44.44,Myopia Management Lenses,30
+2026-04-01,Slovenia,MML30,Optical Chains,101,42.36,22.66,98,42.22,Myopia Management Lenses,30
+2026-04-01,Slovenia,MML30,Online Retailers,29,40.33,22.19,30,40.0,Myopia Management Lenses,30
+2026-05-01,Poland,DCL30,Independent Opticians,2237,25.44,12.13,2223,25.25,Daily Contact Lenses,30
+2026-05-01,Poland,DCL30,Optical Chains,2994,24.16,12.08,3157,23.99,Daily Contact Lenses,30
+2026-05-01,Poland,DCL30,Online Retailers,943,22.61,12.03,956,22.72,Daily Contact Lenses,30
+2026-05-01,Poland,MCL03,Independent Opticians,1112,29.25,14.39,1195,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Poland,MCL03,Optical Chains,1661,27.62,14.17,1716,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Poland,MCL03,Online Retailers,487,25.87,13.7,507,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Poland,MCL06,Independent Opticians,703,52.09,25.57,688,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Poland,MCL06,Optical Chains,998,50.01,26.74,961,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Poland,MCL06,Online Retailers,288,46.94,26.09,293,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Poland,MML30,Independent Opticians,396,43.84,22.65,396,44.44,Myopia Management Lenses,30
+2026-05-01,Poland,MML30,Optical Chains,596,42.54,22.02,570,42.22,Myopia Management Lenses,30
+2026-05-01,Poland,MML30,Online Retailers,159,39.3,22.54,172,40.0,Myopia Management Lenses,30
+2026-05-01,Czechia,DCL30,Independent Opticians,1204,25.42,11.77,1226,25.25,Daily Contact Lenses,30
+2026-05-01,Czechia,DCL30,Optical Chains,1815,23.71,11.8,1779,23.99,Daily Contact Lenses,30
+2026-05-01,Czechia,DCL30,Online Retailers,545,22.51,11.67,523,22.72,Daily Contact Lenses,30
+2026-05-01,Czechia,MCL03,Independent Opticians,644,28.72,14.34,672,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Czechia,MCL03,Optical Chains,970,27.31,13.59,949,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Czechia,MCL03,Online Retailers,289,26.56,13.75,285,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Czechia,MCL06,Independent Opticians,379,51.66,26.03,378,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Czechia,MCL06,Optical Chains,532,49.37,26.66,533,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Czechia,MCL06,Online Retailers,155,47.33,26.74,160,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Czechia,MML30,Independent Opticians,226,43.99,21.48,224,44.44,Myopia Management Lenses,30
+2026-05-01,Czechia,MML30,Optical Chains,317,41.83,22.38,320,42.22,Myopia Management Lenses,30
+2026-05-01,Czechia,MML30,Online Retailers,89,39.62,22.12,96,40.0,Myopia Management Lenses,30
+2026-05-01,Slovakia,DCL30,Independent Opticians,597,25.22,12.32,579,25.25,Daily Contact Lenses,30
+2026-05-01,Slovakia,DCL30,Optical Chains,804,23.91,11.98,838,23.99,Daily Contact Lenses,30
+2026-05-01,Slovakia,DCL30,Online Retailers,247,22.76,11.97,250,22.72,Daily Contact Lenses,30
+2026-05-01,Slovakia,MCL03,Independent Opticians,306,29.51,14.07,326,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovakia,MCL03,Optical Chains,472,27.8,14.4,467,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovakia,MCL03,Online Retailers,133,26.11,14.04,137,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovakia,MCL06,Independent Opticians,176,52.11,26.22,184,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovakia,MCL06,Optical Chains,248,49.72,25.81,257,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovakia,MCL06,Online Retailers,77,47.63,26.01,78,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovakia,MML30,Independent Opticians,103,44.19,21.7,106,44.44,Myopia Management Lenses,30
+2026-05-01,Slovakia,MML30,Optical Chains,155,41.51,21.95,152,42.22,Myopia Management Lenses,30
+2026-05-01,Slovakia,MML30,Online Retailers,45,39.8,21.89,46,40.0,Myopia Management Lenses,30
+2026-05-01,Hungary,DCL30,Independent Opticians,919,24.8,12.3,934,25.25,Daily Contact Lenses,30
+2026-05-01,Hungary,DCL30,Optical Chains,1373,24.07,12.12,1297,23.99,Daily Contact Lenses,30
+2026-05-01,Hungary,DCL30,Online Retailers,399,22.33,12.2,395,22.72,Daily Contact Lenses,30
+2026-05-01,Hungary,MCL03,Independent Opticians,500,29.34,13.63,505,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Hungary,MCL03,Optical Chains,737,27.31,14.12,729,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Hungary,MCL03,Online Retailers,202,26.22,14.39,216,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Hungary,MCL06,Independent Opticians,274,51.77,25.45,281,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Hungary,MCL06,Optical Chains,424,50.16,25.45,408,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Hungary,MCL06,Online Retailers,117,47.59,26.61,121,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Hungary,MML30,Independent Opticians,162,43.68,22.59,170,44.44,Myopia Management Lenses,30
+2026-05-01,Hungary,MML30,Optical Chains,226,42.0,22.33,238,42.22,Myopia Management Lenses,30
+2026-05-01,Hungary,MML30,Online Retailers,68,39.89,22.3,72,40.0,Myopia Management Lenses,30
+2026-05-01,Slovenia,DCL30,Independent Opticians,372,24.85,12.13,386,25.25,Daily Contact Lenses,30
+2026-05-01,Slovenia,DCL30,Optical Chains,582,23.54,12.34,560,23.99,Daily Contact Lenses,30
+2026-05-01,Slovenia,DCL30,Online Retailers,170,22.52,11.69,171,22.72,Daily Contact Lenses,30
+2026-05-01,Slovenia,MCL03,Independent Opticians,225,29.26,13.78,216,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovenia,MCL03,Optical Chains,300,27.35,14.2,306,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovenia,MCL03,Online Retailers,96,26.18,13.63,94,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-05-01,Slovenia,MCL06,Independent Opticians,120,51.52,25.68,123,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovenia,MCL06,Optical Chains,167,49.78,26.31,173,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovenia,MCL06,Online Retailers,53,46.44,26.51,52,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-05-01,Slovenia,MML30,Independent Opticians,71,44.55,22.64,72,44.44,Myopia Management Lenses,30
+2026-05-01,Slovenia,MML30,Optical Chains,107,42.26,21.98,103,42.22,Myopia Management Lenses,30
+2026-05-01,Slovenia,MML30,Online Retailers,30,39.65,21.48,30,40.0,Myopia Management Lenses,30
+2026-06-01,Poland,DCL30,Independent Opticians,2158,25.11,12.32,2257,25.25,Daily Contact Lenses,30
+2026-06-01,Poland,DCL30,Optical Chains,3064,24.07,12.32,3311,23.99,Daily Contact Lenses,30
+2026-06-01,Poland,DCL30,Online Retailers,923,22.58,12.27,994,22.72,Daily Contact Lenses,30
+2026-06-01,Poland,MCL03,Independent Opticians,1251,28.99,13.94,1261,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Poland,MCL03,Optical Chains,1804,27.75,14.29,1811,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Poland,MCL03,Online Retailers,553,25.99,14.1,538,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Poland,MCL06,Independent Opticians,712,51.68,26.04,712,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Poland,MCL06,Optical Chains,1002,49.73,25.7,1017,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Poland,MCL06,Online Retailers,311,46.94,25.51,302,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Poland,MML30,Independent Opticians,400,43.58,22.62,414,44.44,Myopia Management Lenses,30
+2026-06-01,Poland,MML30,Optical Chains,600,41.65,22.4,586,42.22,Myopia Management Lenses,30
+2026-06-01,Poland,MML30,Online Retailers,167,39.83,21.82,179,40.0,Myopia Management Lenses,30
+2026-06-01,Czechia,DCL30,Independent Opticians,1253,25.42,12.31,1266,25.25,Daily Contact Lenses,30
+2026-06-01,Czechia,DCL30,Optical Chains,1870,24.11,11.89,1807,23.99,Daily Contact Lenses,30
+2026-06-01,Czechia,DCL30,Online Retailers,511,22.48,12.11,549,22.72,Daily Contact Lenses,30
+2026-06-01,Czechia,MCL03,Independent Opticians,713,28.88,14.21,694,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Czechia,MCL03,Optical Chains,1015,27.79,13.64,984,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Czechia,MCL03,Online Retailers,311,26.58,14.41,302,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Czechia,MCL06,Independent Opticians,410,51.54,26.63,400,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Czechia,MCL06,Optical Chains,530,49.24,25.75,556,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Czechia,MCL06,Online Retailers,168,46.67,25.46,166,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Czechia,MML30,Independent Opticians,222,44.82,22.37,231,44.44,Myopia Management Lenses,30
+2026-06-01,Czechia,MML30,Optical Chains,342,42.35,22.28,336,42.22,Myopia Management Lenses,30
+2026-06-01,Czechia,MML30,Online Retailers,104,40.13,22.09,101,40.0,Myopia Management Lenses,30
+2026-06-01,Slovakia,DCL30,Independent Opticians,597,25.1,11.77,607,25.25,Daily Contact Lenses,30
+2026-06-01,Slovakia,DCL30,Optical Chains,854,23.91,11.88,889,23.99,Daily Contact Lenses,30
+2026-06-01,Slovakia,DCL30,Online Retailers,269,22.28,11.8,260,22.72,Daily Contact Lenses,30
+2026-06-01,Slovakia,MCL03,Independent Opticians,326,29.14,14.18,334,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovakia,MCL03,Optical Chains,449,28.01,14.28,489,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovakia,MCL03,Online Retailers,136,25.84,13.68,142,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovakia,MCL06,Independent Opticians,190,51.52,25.68,188,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovakia,MCL06,Optical Chains,264,49.36,25.88,271,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovakia,MCL06,Online Retailers,80,47.35,25.48,82,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovakia,MML30,Independent Opticians,116,44.81,22.25,114,44.44,Myopia Management Lenses,30
+2026-06-01,Slovakia,MML30,Optical Chains,150,42.0,21.84,163,42.22,Myopia Management Lenses,30
+2026-06-01,Slovakia,MML30,Online Retailers,46,39.48,22.44,47,40.0,Myopia Management Lenses,30
+2026-06-01,Hungary,DCL30,Independent Opticians,977,25.31,12.3,944,25.25,Daily Contact Lenses,30
+2026-06-01,Hungary,DCL30,Optical Chains,1395,23.74,11.97,1384,23.99,Daily Contact Lenses,30
+2026-06-01,Hungary,DCL30,Online Retailers,414,22.4,11.67,407,22.72,Daily Contact Lenses,30
+2026-06-01,Hungary,MCL03,Independent Opticians,528,28.72,14.4,530,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Hungary,MCL03,Optical Chains,709,27.61,13.86,751,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Hungary,MCL03,Online Retailers,234,26.04,14.42,220,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Hungary,MCL06,Independent Opticians,301,51.56,26.38,300,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Hungary,MCL06,Optical Chains,396,50.32,26.31,417,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Hungary,MCL06,Online Retailers,133,46.76,26.65,126,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Hungary,MML30,Independent Opticians,171,44.8,22.01,175,44.44,Myopia Management Lenses,30
+2026-06-01,Hungary,MML30,Optical Chains,249,41.47,22.28,249,42.22,Myopia Management Lenses,30
+2026-06-01,Hungary,MML30,Online Retailers,72,39.74,22.26,75,40.0,Myopia Management Lenses,30
+2026-06-01,Slovenia,DCL30,Independent Opticians,387,24.82,11.85,413,25.25,Daily Contact Lenses,30
+2026-06-01,Slovenia,DCL30,Optical Chains,559,23.88,12.34,598,23.99,Daily Contact Lenses,30
+2026-06-01,Slovenia,DCL30,Online Retailers,175,22.58,11.68,179,22.72,Daily Contact Lenses,30
+2026-06-01,Slovenia,MCL03,Independent Opticians,227,29.06,13.77,224,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovenia,MCL03,Optical Chains,327,27.42,13.99,315,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovenia,MCL03,Online Retailers,94,26.42,14.15,97,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-06-01,Slovenia,MCL06,Independent Opticians,130,52.74,25.93,129,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovenia,MCL06,Optical Chains,177,50.26,26.48,180,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovenia,MCL06,Online Retailers,52,46.37,26.23,54,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-06-01,Slovenia,MML30,Independent Opticians,73,44.0,21.42,74,44.44,Myopia Management Lenses,30
+2026-06-01,Slovenia,MML30,Optical Chains,110,42.13,21.4,105,42.22,Myopia Management Lenses,30
+2026-06-01,Slovenia,MML30,Online Retailers,31,40.21,22.09,32,40.0,Myopia Management Lenses,30
+2026-07-01,Poland,DCL30,Independent Opticians,2100,24.91,12.15,2233,25.25,Daily Contact Lenses,30
+2026-07-01,Poland,DCL30,Optical Chains,3249,23.84,12.24,3245,23.99,Daily Contact Lenses,30
+2026-07-01,Poland,DCL30,Online Retailers,1009,22.54,11.79,975,22.72,Daily Contact Lenses,30
+2026-07-01,Poland,MCL03,Independent Opticians,1282,29.34,13.72,1241,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Poland,MCL03,Optical Chains,1821,27.81,13.9,1744,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Poland,MCL03,Online Retailers,490,26.36,14.02,521,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Poland,MCL06,Independent Opticians,656,52.4,25.99,701,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Poland,MCL06,Optical Chains,1007,49.26,25.96,1004,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Poland,MCL06,Online Retailers,311,46.47,26.52,297,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Poland,MML30,Independent Opticians,396,44.38,22.43,415,44.44,Myopia Management Lenses,30
+2026-07-01,Poland,MML30,Optical Chains,559,42.28,21.38,575,42.22,Myopia Management Lenses,30
+2026-07-01,Poland,MML30,Online Retailers,172,39.37,21.35,178,40.0,Myopia Management Lenses,30
+2026-07-01,Czechia,DCL30,Independent Opticians,1308,25.04,11.99,1237,25.25,Daily Contact Lenses,30
+2026-07-01,Czechia,DCL30,Optical Chains,1860,23.86,12.2,1772,23.99,Daily Contact Lenses,30
+2026-07-01,Czechia,DCL30,Online Retailers,533,22.78,11.71,540,22.72,Daily Contact Lenses,30
+2026-07-01,Czechia,MCL03,Independent Opticians,665,29.29,14.11,674,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Czechia,MCL03,Optical Chains,978,28.06,14.16,963,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Czechia,MCL03,Online Retailers,291,26.17,14.16,288,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Czechia,MCL06,Independent Opticians,396,51.65,26.49,388,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Czechia,MCL06,Optical Chains,544,49.66,25.47,561,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Czechia,MCL06,Online Retailers,168,47.65,26.52,164,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Czechia,MML30,Independent Opticians,215,43.95,22.27,230,44.44,Myopia Management Lenses,30
+2026-07-01,Czechia,MML30,Optical Chains,307,42.17,22.53,331,42.22,Myopia Management Lenses,30
+2026-07-01,Czechia,MML30,Online Retailers,99,40.36,21.58,97,40.0,Myopia Management Lenses,30
+2026-07-01,Slovakia,DCL30,Independent Opticians,570,25.31,12.08,598,25.25,Daily Contact Lenses,30
+2026-07-01,Slovakia,DCL30,Optical Chains,833,23.61,11.91,879,23.99,Daily Contact Lenses,30
+2026-07-01,Slovakia,DCL30,Online Retailers,270,22.6,11.95,263,22.72,Daily Contact Lenses,30
+2026-07-01,Slovakia,MCL03,Independent Opticians,337,29.47,14.41,331,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovakia,MCL03,Optical Chains,482,27.59,13.76,479,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovakia,MCL03,Online Retailers,134,26.61,14.4,139,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovakia,MCL06,Independent Opticians,189,51.82,25.44,187,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovakia,MCL06,Optical Chains,266,48.92,25.45,270,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovakia,MCL06,Online Retailers,76,46.56,26.14,80,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovakia,MML30,Independent Opticians,112,44.33,21.92,111,44.44,Myopia Management Lenses,30
+2026-07-01,Slovakia,MML30,Optical Chains,164,41.85,22.46,158,42.22,Myopia Management Lenses,30
+2026-07-01,Slovakia,MML30,Online Retailers,45,39.77,22.05,48,40.0,Myopia Management Lenses,30
+2026-07-01,Hungary,DCL30,Independent Opticians,935,25.1,12.3,942,25.25,Daily Contact Lenses,30
+2026-07-01,Hungary,DCL30,Optical Chains,1406,24.1,11.97,1340,23.99,Daily Contact Lenses,30
+2026-07-01,Hungary,DCL30,Online Retailers,384,22.6,12.26,400,22.72,Daily Contact Lenses,30
+2026-07-01,Hungary,MCL03,Independent Opticians,518,29.24,14.29,509,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Hungary,MCL03,Optical Chains,766,27.61,13.9,742,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Hungary,MCL03,Online Retailers,216,25.95,14.31,217,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Hungary,MCL06,Independent Opticians,306,51.62,26.3,287,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Hungary,MCL06,Optical Chains,433,49.14,25.24,411,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Hungary,MCL06,Online Retailers,124,47.38,26.01,123,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Hungary,MML30,Independent Opticians,162,44.22,21.36,174,44.44,Myopia Management Lenses,30
+2026-07-01,Hungary,MML30,Optical Chains,232,41.53,21.41,244,42.22,Myopia Management Lenses,30
+2026-07-01,Hungary,MML30,Online Retailers,76,40.2,21.78,75,40.0,Myopia Management Lenses,30
+2026-07-01,Slovenia,DCL30,Independent Opticians,393,25.37,11.77,398,25.25,Daily Contact Lenses,30
+2026-07-01,Slovenia,DCL30,Optical Chains,543,23.8,12.04,581,23.99,Daily Contact Lenses,30
+2026-07-01,Slovenia,DCL30,Online Retailers,178,22.85,12.29,173,22.72,Daily Contact Lenses,30
+2026-07-01,Slovenia,MCL03,Independent Opticians,206,29.02,13.7,220,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovenia,MCL03,Optical Chains,298,27.87,14.03,320,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovenia,MCL03,Online Retailers,94,26.62,13.98,96,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-07-01,Slovenia,MCL06,Independent Opticians,125,52.05,25.33,127,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovenia,MCL06,Optical Chains,182,49.03,26.25,176,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovenia,MCL06,Online Retailers,54,46.86,26.11,53,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-07-01,Slovenia,MML30,Independent Opticians,72,43.7,22.28,74,44.44,Myopia Management Lenses,30
+2026-07-01,Slovenia,MML30,Optical Chains,100,41.93,21.72,104,42.22,Myopia Management Lenses,30
+2026-07-01,Slovenia,MML30,Online Retailers,32,40.36,21.73,32,40.0,Myopia Management Lenses,30
+2026-08-01,Poland,DCL30,Independent Opticians,2148,25.12,11.97,2068,25.25,Daily Contact Lenses,30
+2026-08-01,Poland,DCL30,Optical Chains,3069,23.77,12.0,2952,23.99,Daily Contact Lenses,30
+2026-08-01,Poland,DCL30,Online Retailers,828,22.89,12.12,896,22.72,Daily Contact Lenses,30
+2026-08-01,Poland,MCL03,Independent Opticians,1143,28.75,14.09,1134,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Poland,MCL03,Optical Chains,1566,28.09,13.84,1577,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Poland,MCL03,Online Retailers,486,26.25,14.15,473,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Poland,MCL06,Independent Opticians,664,52.02,25.97,640,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Poland,MCL06,Optical Chains,904,50.16,25.33,910,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Poland,MCL06,Online Retailers,284,47.49,26.12,271,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Poland,MML30,Independent Opticians,381,43.72,22.08,374,44.44,Myopia Management Lenses,30
+2026-08-01,Poland,MML30,Optical Chains,543,41.84,22.05,541,42.22,Myopia Management Lenses,30
+2026-08-01,Poland,MML30,Online Retailers,162,40.02,21.64,163,40.0,Myopia Management Lenses,30
+2026-08-01,Czechia,DCL30,Independent Opticians,1201,24.94,11.66,1158,25.25,Daily Contact Lenses,30
+2026-08-01,Czechia,DCL30,Optical Chains,1537,23.76,11.71,1642,23.99,Daily Contact Lenses,30
+2026-08-01,Czechia,DCL30,Online Retailers,488,22.32,11.83,490,22.72,Daily Contact Lenses,30
+2026-08-01,Czechia,MCL03,Independent Opticians,637,29.51,14.37,631,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Czechia,MCL03,Optical Chains,857,27.28,14.22,893,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Czechia,MCL03,Online Retailers,253,26.21,13.71,271,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Czechia,MCL06,Independent Opticians,367,51.54,26.43,360,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Czechia,MCL06,Optical Chains,530,49.39,25.45,501,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Czechia,MCL06,Online Retailers,146,46.63,25.52,150,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Czechia,MML30,Independent Opticians,216,44.79,21.66,208,44.44,Myopia Management Lenses,30
+2026-08-01,Czechia,MML30,Optical Chains,310,41.59,21.97,305,42.22,Myopia Management Lenses,30
+2026-08-01,Czechia,MML30,Online Retailers,89,39.88,21.86,91,40.0,Myopia Management Lenses,30
+2026-08-01,Slovakia,DCL30,Independent Opticians,556,25.39,11.72,550,25.25,Daily Contact Lenses,30
+2026-08-01,Slovakia,DCL30,Optical Chains,748,23.82,12.12,808,23.99,Daily Contact Lenses,30
+2026-08-01,Slovakia,DCL30,Online Retailers,230,22.35,11.74,238,22.72,Daily Contact Lenses,30
+2026-08-01,Slovakia,MCL03,Independent Opticians,318,29.18,13.76,303,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovakia,MCL03,Optical Chains,420,27.66,13.85,441,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovakia,MCL03,Online Retailers,123,26.18,13.8,128,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovakia,MCL06,Independent Opticians,164,51.64,26.7,170,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovakia,MCL06,Optical Chains,231,49.27,25.6,247,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovakia,MCL06,Online Retailers,75,46.63,25.74,73,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovakia,MML30,Independent Opticians,95,44.29,21.5,102,44.44,Myopia Management Lenses,30
+2026-08-01,Slovakia,MML30,Optical Chains,144,41.94,22.59,143,42.22,Myopia Management Lenses,30
+2026-08-01,Slovakia,MML30,Online Retailers,43,39.54,21.55,43,40.0,Myopia Management Lenses,30
+2026-08-01,Hungary,DCL30,Independent Opticians,872,25.08,12.1,856,25.25,Daily Contact Lenses,30
+2026-08-01,Hungary,DCL30,Optical Chains,1267,23.53,12.16,1234,23.99,Daily Contact Lenses,30
+2026-08-01,Hungary,DCL30,Online Retailers,355,22.69,11.7,366,22.72,Daily Contact Lenses,30
+2026-08-01,Hungary,MCL03,Independent Opticians,458,29.1,14.16,466,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Hungary,MCL03,Optical Chains,683,27.35,14.04,685,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Hungary,MCL03,Online Retailers,203,26.39,14.19,201,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Hungary,MCL06,Independent Opticians,259,51.76,26.35,266,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Hungary,MCL06,Optical Chains,361,50.29,25.95,376,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Hungary,MCL06,Online Retailers,120,47.54,26.5,114,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Hungary,MML30,Independent Opticians,149,43.63,21.5,156,44.44,Myopia Management Lenses,30
+2026-08-01,Hungary,MML30,Optical Chains,215,42.26,22.45,226,42.22,Myopia Management Lenses,30
+2026-08-01,Hungary,MML30,Online Retailers,68,40.1,22.21,67,40.0,Myopia Management Lenses,30
+2026-08-01,Slovenia,DCL30,Independent Opticians,363,24.98,12.01,377,25.25,Daily Contact Lenses,30
+2026-08-01,Slovenia,DCL30,Optical Chains,535,23.58,11.75,539,23.99,Daily Contact Lenses,30
+2026-08-01,Slovenia,DCL30,Online Retailers,166,22.85,12.01,157,22.72,Daily Contact Lenses,30
+2026-08-01,Slovenia,MCL03,Independent Opticians,191,29.17,13.77,199,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovenia,MCL03,Optical Chains,289,27.56,14.26,285,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovenia,MCL03,Online Retailers,88,25.99,14.01,87,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-08-01,Slovenia,MCL06,Independent Opticians,116,51.69,26.29,113,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovenia,MCL06,Optical Chains,159,50.09,26.69,166,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovenia,MCL06,Online Retailers,46,47.37,26.65,50,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-08-01,Slovenia,MML30,Independent Opticians,64,44.17,22.19,68,44.44,Myopia Management Lenses,30
+2026-08-01,Slovenia,MML30,Optical Chains,98,41.44,22.42,97,42.22,Myopia Management Lenses,30
+2026-08-01,Slovenia,MML30,Online Retailers,29,39.9,21.97,30,40.0,Myopia Management Lenses,30
+2026-09-01,Poland,DCL30,Independent Opticians,2326,25.04,12.02,2220,25.25,Daily Contact Lenses,30
+2026-09-01,Poland,DCL30,Optical Chains,3073,24.02,12.32,3218,23.99,Daily Contact Lenses,30
+2026-09-01,Poland,DCL30,Online Retailers,970,22.8,11.66,962,22.72,Daily Contact Lenses,30
+2026-09-01,Poland,MCL03,Independent Opticians,1263,28.86,13.89,1256,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Poland,MCL03,Optical Chains,1769,27.38,13.95,1768,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Poland,MCL03,Online Retailers,537,26.62,13.7,535,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Poland,MCL06,Independent Opticians,652,52.58,25.58,690,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Poland,MCL06,Optical Chains,950,48.95,26.2,1018,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Poland,MCL06,Online Retailers,309,47.35,26.65,300,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Poland,MML30,Independent Opticians,424,44.44,22.03,411,44.44,Myopia Management Lenses,30
+2026-09-01,Poland,MML30,Optical Chains,586,42.12,21.81,599,42.22,Myopia Management Lenses,30
+2026-09-01,Poland,MML30,Online Retailers,170,39.84,21.38,175,40.0,Myopia Management Lenses,30
+2026-09-01,Czechia,DCL30,Independent Opticians,1319,25.42,12.33,1261,25.25,Daily Contact Lenses,30
+2026-09-01,Czechia,DCL30,Optical Chains,1825,23.81,12.33,1816,23.99,Daily Contact Lenses,30
+2026-09-01,Czechia,DCL30,Online Retailers,525,22.77,11.65,535,22.72,Daily Contact Lenses,30
+2026-09-01,Czechia,MCL03,Independent Opticians,712,28.76,13.98,686,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Czechia,MCL03,Optical Chains,953,27.98,14.35,975,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Czechia,MCL03,Online Retailers,280,26.51,14.41,291,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Czechia,MCL06,Independent Opticians,395,52.9,26.45,397,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Czechia,MCL06,Optical Chains,564,48.92,25.32,561,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Czechia,MCL06,Online Retailers,171,47.09,26.05,167,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Czechia,MML30,Independent Opticians,237,43.8,22.2,229,44.44,Myopia Management Lenses,30
+2026-09-01,Czechia,MML30,Optical Chains,330,42.23,21.56,328,42.22,Myopia Management Lenses,30
+2026-09-01,Czechia,MML30,Online Retailers,93,39.42,21.36,99,40.0,Myopia Management Lenses,30
+2026-09-01,Slovakia,DCL30,Independent Opticians,637,25.4,12.17,621,25.25,Daily Contact Lenses,30
+2026-09-01,Slovakia,DCL30,Optical Chains,853,23.82,11.72,887,23.99,Daily Contact Lenses,30
+2026-09-01,Slovakia,DCL30,Online Retailers,274,22.48,11.95,261,22.72,Daily Contact Lenses,30
+2026-09-01,Slovakia,MCL03,Independent Opticians,326,29.25,14.18,331,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovakia,MCL03,Optical Chains,456,28.02,14.35,475,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovakia,MCL03,Online Retailers,133,26.34,14.11,143,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovakia,MCL06,Independent Opticians,198,51.92,25.67,188,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovakia,MCL06,Optical Chains,261,49.7,26.03,271,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovakia,MCL06,Online Retailers,85,47.43,25.93,81,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovakia,MML30,Independent Opticians,104,44.04,21.37,110,44.44,Myopia Management Lenses,30
+2026-09-01,Slovakia,MML30,Optical Chains,154,42.57,22.55,158,42.22,Myopia Management Lenses,30
+2026-09-01,Slovakia,MML30,Online Retailers,48,39.37,22.19,47,40.0,Myopia Management Lenses,30
+2026-09-01,Hungary,DCL30,Independent Opticians,946,24.9,11.78,935,25.25,Daily Contact Lenses,30
+2026-09-01,Hungary,DCL30,Optical Chains,1288,23.76,11.75,1339,23.99,Daily Contact Lenses,30
+2026-09-01,Hungary,DCL30,Online Retailers,400,22.3,12.09,411,22.72,Daily Contact Lenses,30
+2026-09-01,Hungary,MCL03,Independent Opticians,506,29.35,13.7,516,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Hungary,MCL03,Optical Chains,693,27.95,14.36,732,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Hungary,MCL03,Online Retailers,220,25.93,13.59,223,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Hungary,MCL06,Independent Opticians,274,52.91,26.65,297,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Hungary,MCL06,Optical Chains,396,49.47,26.76,415,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Hungary,MCL06,Online Retailers,123,47.69,26.45,127,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Hungary,MML30,Independent Opticians,165,43.89,21.34,176,44.44,Myopia Management Lenses,30
+2026-09-01,Hungary,MML30,Optical Chains,254,41.6,21.44,248,42.22,Myopia Management Lenses,30
+2026-09-01,Hungary,MML30,Online Retailers,71,40.04,21.91,75,40.0,Myopia Management Lenses,30
+2026-09-01,Slovenia,DCL30,Independent Opticians,427,24.79,12.18,400,25.25,Daily Contact Lenses,30
+2026-09-01,Slovenia,DCL30,Optical Chains,601,23.76,11.8,592,23.99,Daily Contact Lenses,30
+2026-09-01,Slovenia,DCL30,Online Retailers,170,22.38,12.19,174,22.72,Daily Contact Lenses,30
+2026-09-01,Slovenia,MCL03,Independent Opticians,233,29.52,14.03,226,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovenia,MCL03,Optical Chains,322,27.53,14.16,318,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovenia,MCL03,Online Retailers,89,26.36,14.3,93,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-09-01,Slovenia,MCL06,Independent Opticians,129,51.76,26.45,124,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovenia,MCL06,Optical Chains,185,49.67,26.45,181,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovenia,MCL06,Online Retailers,56,46.5,25.59,54,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-09-01,Slovenia,MML30,Independent Opticians,77,43.78,22.21,73,44.44,Myopia Management Lenses,30
+2026-09-01,Slovenia,MML30,Optical Chains,102,41.42,22.59,107,42.22,Myopia Management Lenses,30
+2026-09-01,Slovenia,MML30,Online Retailers,30,39.79,21.44,32,40.0,Myopia Management Lenses,30
+2026-10-01,Poland,DCL30,Independent Opticians,2119,25.24,11.7,2184,25.25,Daily Contact Lenses,30
+2026-10-01,Poland,DCL30,Optical Chains,3094,24.17,12.13,3116,23.99,Daily Contact Lenses,30
+2026-10-01,Poland,DCL30,Online Retailers,967,22.95,12.24,917,22.72,Daily Contact Lenses,30
+2026-10-01,Poland,MCL03,Independent Opticians,1124,29.32,13.73,1205,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Poland,MCL03,Optical Chains,1774,27.81,14.41,1690,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Poland,MCL03,Online Retailers,486,25.89,14.41,518,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Poland,MCL06,Independent Opticians,688,53.02,25.42,672,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Poland,MCL06,Optical Chains,1012,49.26,25.65,967,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Poland,MCL06,Online Retailers,300,46.82,25.62,287,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Poland,MML30,Independent Opticians,416,44.38,21.93,392,44.44,Myopia Management Lenses,30
+2026-10-01,Poland,MML30,Optical Chains,565,42.04,21.82,574,42.22,Myopia Management Lenses,30
+2026-10-01,Poland,MML30,Online Retailers,168,39.48,22.4,170,40.0,Myopia Management Lenses,30
+2026-10-01,Czechia,DCL30,Independent Opticians,1276,25.08,12.11,1225,25.25,Daily Contact Lenses,30
+2026-10-01,Czechia,DCL30,Optical Chains,1791,24.08,11.72,1780,23.99,Daily Contact Lenses,30
+2026-10-01,Czechia,DCL30,Online Retailers,507,22.6,12.23,534,22.72,Daily Contact Lenses,30
+2026-10-01,Czechia,MCL03,Independent Opticians,648,29.11,13.79,677,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Czechia,MCL03,Optical Chains,978,28.05,14.02,941,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Czechia,MCL03,Online Retailers,291,26.11,14.22,287,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Czechia,MCL06,Independent Opticians,354,52.49,26.42,384,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Czechia,MCL06,Optical Chains,556,49.55,25.68,537,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Czechia,MCL06,Online Retailers,161,47.08,25.52,159,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Czechia,MML30,Independent Opticians,210,43.62,22.15,225,44.44,Myopia Management Lenses,30
+2026-10-01,Czechia,MML30,Optical Chains,305,42.32,21.48,317,42.22,Myopia Management Lenses,30
+2026-10-01,Czechia,MML30,Online Retailers,92,39.24,21.95,96,40.0,Myopia Management Lenses,30
+2026-10-01,Slovakia,DCL30,Independent Opticians,595,24.78,11.73,601,25.25,Daily Contact Lenses,30
+2026-10-01,Slovakia,DCL30,Optical Chains,880,23.74,11.67,846,23.99,Daily Contact Lenses,30
+2026-10-01,Slovakia,DCL30,Online Retailers,247,22.83,12.02,252,22.72,Daily Contact Lenses,30
+2026-10-01,Slovakia,MCL03,Independent Opticians,311,29.33,14.15,320,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovakia,MCL03,Optical Chains,433,27.35,14.34,458,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovakia,MCL03,Online Retailers,139,25.94,14.03,136,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovakia,MCL06,Independent Opticians,182,51.57,25.22,184,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovakia,MCL06,Optical Chains,247,48.91,26.75,264,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovakia,MCL06,Online Retailers,73,46.48,26.58,77,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovakia,MML30,Independent Opticians,102,43.78,22.34,106,44.44,Myopia Management Lenses,30
+2026-10-01,Slovakia,MML30,Optical Chains,157,42.06,21.94,155,42.22,Myopia Management Lenses,30
+2026-10-01,Slovakia,MML30,Online Retailers,47,39.52,21.63,45,40.0,Myopia Management Lenses,30
+2026-10-01,Hungary,DCL30,Independent Opticians,923,25.31,11.7,918,25.25,Daily Contact Lenses,30
+2026-10-01,Hungary,DCL30,Optical Chains,1267,23.87,12.22,1308,23.99,Daily Contact Lenses,30
+2026-10-01,Hungary,DCL30,Online Retailers,389,22.44,11.84,396,22.72,Daily Contact Lenses,30
+2026-10-01,Hungary,MCL03,Independent Opticians,501,29.33,14.17,494,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Hungary,MCL03,Optical Chains,718,27.39,14.34,720,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Hungary,MCL03,Online Retailers,210,26.45,14.01,213,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Hungary,MCL06,Independent Opticians,266,51.63,25.52,285,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Hungary,MCL06,Optical Chains,404,49.82,26.49,398,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Hungary,MCL06,Online Retailers,117,46.9,25.69,121,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Hungary,MML30,Independent Opticians,175,43.68,22.59,167,44.44,Myopia Management Lenses,30
+2026-10-01,Hungary,MML30,Optical Chains,244,41.66,21.63,236,42.22,Myopia Management Lenses,30
+2026-10-01,Hungary,MML30,Online Retailers,67,40.21,21.98,70,40.0,Myopia Management Lenses,30
+2026-10-01,Slovenia,DCL30,Independent Opticians,409,25.22,11.79,388,25.25,Daily Contact Lenses,30
+2026-10-01,Slovenia,DCL30,Optical Chains,537,23.52,12.08,558,23.99,Daily Contact Lenses,30
+2026-10-01,Slovenia,DCL30,Online Retailers,169,22.28,12.18,166,22.72,Daily Contact Lenses,30
+2026-10-01,Slovenia,MCL03,Independent Opticians,216,29.45,14.14,218,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovenia,MCL03,Optical Chains,298,27.3,13.92,305,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovenia,MCL03,Online Retailers,87,26.34,14.12,93,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-10-01,Slovenia,MCL06,Independent Opticians,119,51.94,26.48,124,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovenia,MCL06,Optical Chains,164,49.71,25.56,171,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovenia,MCL06,Online Retailers,49,46.69,26.55,52,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-10-01,Slovenia,MML30,Independent Opticians,68,43.79,21.66,73,44.44,Myopia Management Lenses,30
+2026-10-01,Slovenia,MML30,Optical Chains,97,41.62,22.58,103,42.22,Myopia Management Lenses,30
+2026-10-01,Slovenia,MML30,Online Retailers,29,39.42,22.3,31,40.0,Myopia Management Lenses,30
+2026-11-01,Poland,DCL30,Independent Opticians,2392,25.39,11.68,2314,25.25,Daily Contact Lenses,30
+2026-11-01,Poland,DCL30,Optical Chains,3153,23.67,11.99,3254,23.99,Daily Contact Lenses,30
+2026-11-01,Poland,DCL30,Online Retailers,954,22.51,12.08,996,22.72,Daily Contact Lenses,30
+2026-11-01,Poland,MCL03,Independent Opticians,1326,29.47,14.41,1291,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Poland,MCL03,Optical Chains,1867,28.02,13.78,1841,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Poland,MCL03,Online Retailers,518,26.05,13.6,532,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Poland,MCL06,Independent Opticians,698,51.66,26.64,723,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Poland,MCL06,Optical Chains,1009,50.24,25.42,1017,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Poland,MCL06,Online Retailers,307,46.77,25.97,312,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Poland,MML30,Independent Opticians,434,44.5,21.58,414,44.44,Myopia Management Lenses,30
+2026-11-01,Poland,MML30,Optical Chains,586,42.32,22.36,613,42.22,Myopia Management Lenses,30
+2026-11-01,Poland,MML30,Online Retailers,182,39.26,22.47,183,40.0,Myopia Management Lenses,30
+2026-11-01,Czechia,DCL30,Independent Opticians,1475,24.82,12.08,1280,25.25,Daily Contact Lenses,30
+2026-11-01,Czechia,DCL30,Optical Chains,1990,24.23,11.83,1824,23.99,Daily Contact Lenses,30
+2026-11-01,Czechia,DCL30,Online Retailers,602,22.9,11.8,564,22.72,Daily Contact Lenses,30
+2026-11-01,Czechia,MCL03,Independent Opticians,745,29.52,14.21,699,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Czechia,MCL03,Optical Chains,1055,27.73,13.76,1014,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Czechia,MCL03,Online Retailers,321,26.22,14.41,309,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Czechia,MCL06,Independent Opticians,446,51.54,26.48,403,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Czechia,MCL06,Optical Chains,606,49.04,25.83,571,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Czechia,MCL06,Online Retailers,191,46.41,26.1,172,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Czechia,MML30,Independent Opticians,248,43.62,21.43,232,44.44,Myopia Management Lenses,30
+2026-11-01,Czechia,MML30,Optical Chains,381,41.51,22.2,344,42.22,Myopia Management Lenses,30
+2026-11-01,Czechia,MML30,Online Retailers,113,39.43,22.27,100,40.0,Myopia Management Lenses,30
+2026-11-01,Slovakia,DCL30,Independent Opticians,648,25.35,12.08,619,25.25,Daily Contact Lenses,30
+2026-11-01,Slovakia,DCL30,Optical Chains,909,23.81,12.1,887,23.99,Daily Contact Lenses,30
+2026-11-01,Slovakia,DCL30,Online Retailers,280,22.71,11.65,274,22.72,Daily Contact Lenses,30
+2026-11-01,Slovakia,MCL03,Independent Opticians,351,29.38,13.97,336,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovakia,MCL03,Optical Chains,473,27.69,13.7,495,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovakia,MCL03,Online Retailers,143,26.07,13.88,148,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovakia,MCL06,Independent Opticians,198,51.57,25.56,196,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovakia,MCL06,Optical Chains,274,49.91,25.82,282,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovakia,MCL06,Online Retailers,87,47.5,25.99,84,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovakia,MML30,Independent Opticians,112,43.68,21.5,116,44.44,Myopia Management Lenses,30
+2026-11-01,Slovakia,MML30,Optical Chains,157,42.1,22.31,160,42.22,Myopia Management Lenses,30
+2026-11-01,Slovakia,MML30,Online Retailers,50,39.64,22.19,49,40.0,Myopia Management Lenses,30
+2026-11-01,Hungary,DCL30,Independent Opticians,724,25.47,12.32,976,25.25,Daily Contact Lenses,30
+2026-11-01,Hungary,DCL30,Optical Chains,946,23.87,12.15,1395,23.99,Daily Contact Lenses,30
+2026-11-01,Hungary,DCL30,Online Retailers,286,22.85,11.74,424,22.72,Daily Contact Lenses,30
+2026-11-01,Hungary,MCL03,Independent Opticians,366,29.0,13.61,542,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Hungary,MCL03,Optical Chains,528,28.04,13.71,766,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Hungary,MCL03,Online Retailers,166,26.53,13.87,228,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Hungary,MCL06,Independent Opticians,220,52.94,26.2,301,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Hungary,MCL06,Optical Chains,297,49.39,26.29,428,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Hungary,MCL06,Online Retailers,95,46.76,26.72,128,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Hungary,MML30,Independent Opticians,134,44.13,21.56,176,44.44,Myopia Management Lenses,30
+2026-11-01,Hungary,MML30,Optical Chains,175,42.17,21.53,249,42.22,Myopia Management Lenses,30
+2026-11-01,Hungary,MML30,Online Retailers,57,40.06,21.37,75,40.0,Myopia Management Lenses,30
+2026-11-01,Slovenia,DCL30,Independent Opticians,398,25.45,11.88,422,25.25,Daily Contact Lenses,30
+2026-11-01,Slovenia,DCL30,Optical Chains,617,23.97,12.05,595,23.99,Daily Contact Lenses,30
+2026-11-01,Slovenia,DCL30,Online Retailers,185,22.63,11.73,182,22.72,Daily Contact Lenses,30
+2026-11-01,Slovenia,MCL03,Independent Opticians,236,29.26,14.28,229,29.29,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovenia,MCL03,Optical Chains,318,27.51,14.3,319,27.83,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovenia,MCL03,Online Retailers,92,26.53,14.42,96,26.36,Monthly Contact Lenses - 3 Pack,3
+2026-11-01,Slovenia,MCL06,Independent Opticians,128,52.68,26.24,128,52.52,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovenia,MCL06,Optical Chains,191,50.24,25.93,188,49.89,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovenia,MCL06,Online Retailers,54,47.36,25.7,55,47.27,Monthly Contact Lenses - 6 Pack,6
+2026-11-01,Slovenia,MML30,Independent Opticians,71,44.45,22.22,76,44.44,Myopia Management Lenses,30
+2026-11-01,Slovenia,MML30,Optical Chains,103,42.09,21.6,110,42.22,Myopia Management Lenses,30
+2026-11-01,Slovenia,MML30,Online Retailers,34,40.0,21.56,33,40.0,Myopia Management Lenses,30
