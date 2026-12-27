@@ -1,0 +1,2254 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1214.1327                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='d448cbf052af7a45221840c51b9ceb0a664ecdbf4a28a27d9bd3b050271dabb0' _.fcp.WorkbookFingerprinting.true...creator-author-id='d448cbf052af7a45221840c51b9ceb0a664ecdbf4a28a27d9bd3b050271dabb0' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='d448cbf052af7a45221840c51b9ceb0a664ecdbf4a28a27d9bd3b050271dabb0' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='d448cbf052af7a45221840c51b9ceb0a664ecdbf4a28a27d9bd3b050271dabb0' locale='en_US' original-version='18.1' source-build='2026.3.3 (20263.26.1214.1327)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+        <calculation class='tableau' formula='#2026-11-01#' />
+        <members>
+          <member value='#2024-12-01#' />
+          <member value='#2025-01-01#' />
+          <member value='#2025-02-01#' />
+          <member value='#2025-03-01#' />
+          <member value='#2025-04-01#' />
+          <member value='#2025-05-01#' />
+          <member value='#2025-06-01#' />
+          <member value='#2025-07-01#' />
+          <member value='#2025-08-01#' />
+          <member value='#2025-09-01#' />
+          <member value='#2025-10-01#' />
+          <member value='#2025-11-01#' />
+          <member value='#2025-12-01#' />
+          <member value='#2026-01-01#' />
+          <member value='#2026-02-01#' />
+          <member value='#2026-03-01#' />
+          <member value='#2026-04-01#' />
+          <member value='#2026-05-01#' />
+          <member value='#2026-06-01#' />
+          <member value='#2026-07-01#' />
+          <member value='#2026-08-01#' />
+          <member value='#2026-09-01#' />
+          <member value='#2026-10-01#' />
+          <member value='#2026-11-01#' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='sales_financials' inline='true' name='federated.1li2z2a17vtua91crg59g0xq0pe4' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='CEE Sales Financials' name='textscan.1gw78tn1y57h6015yjnar0fkhj01'>
+            <connection class='textscan' directory='C:/Users/xbots/Desktop/Projects/cee-commercial-performance/data/processed' filename='sales_financials.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1gw78tn1y57h6015yjnar0fkhj01' name='sales_financials.csv' table='[sales_financials#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='pl_PL'>
+            <column datatype='date' name='month' ordinal='0' />
+            <column datatype='string' name='country' ordinal='1' />
+            <column datatype='string' name='product_id' ordinal='2' />
+            <column datatype='string' name='customer_segment' ordinal='3' />
+            <column datatype='integer' name='actual_packs' ordinal='4' />
+            <column datatype='real' name='actual_net_price_eur' ordinal='5' />
+            <column datatype='real' name='unit_cost_eur' ordinal='6' />
+            <column datatype='integer' name='budget_packs' ordinal='7' />
+            <column datatype='real' name='budget_net_price_eur' ordinal='8' />
+            <column datatype='string' name='product_name' ordinal='9' />
+            <column datatype='integer' name='pack_size' ordinal='10' />
+            <column datatype='integer' name='actual_lenses' ordinal='11' />
+            <column datatype='integer' name='budget_lenses' ordinal='12' />
+            <column datatype='real' name='net_sales_eur' ordinal='13' />
+            <column datatype='real' name='budget_revenue_eur' ordinal='14' />
+            <column datatype='real' name='budget_variance_eur' ordinal='15' />
+            <column datatype='real' name='cogs_eur' ordinal='16' />
+            <column datatype='real' name='gross_profit_eur' ordinal='17' />
+            <column datatype='real' name='volume_effect_eur' ordinal='18' />
+            <column datatype='real' name='price_effect_eur' ordinal='19' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;binary&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;zł&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pl_PL&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_id]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>product_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_segment]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actual_packs</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[actual_packs]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>actual_packs</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actual_net_price_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[actual_net_price_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>actual_net_price_eur</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_cost_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[unit_cost_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>unit_cost_eur</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>budget_packs</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[budget_packs]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>budget_packs</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>budget_net_price_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[budget_net_price_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>budget_net_price_eur</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_name]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>product_name</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pack_size</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[pack_size]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>pack_size</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actual_lenses</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[actual_lenses]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>actual_lenses</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>budget_lenses</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[budget_lenses]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>budget_lenses</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_sales_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_sales_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>net_sales_eur</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>budget_revenue_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[budget_revenue_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>budget_revenue_eur</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>budget_variance_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[budget_variance_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>budget_variance_eur</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cogs_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cogs_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>cogs_eur</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gross_profit_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_profit_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>gross_profit_eur</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>volume_effect_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[volume_effect_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>volume_effect_eur</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price_effect_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[price_effect_eur]</local-name>
+            <parent-name>[sales_financials.csv]</parent-name>
+            <remote-alias>price_effect_eur</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_revenue_eur:qk]&quot;' value='Budget' />
+          <alias key='&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:net_sales_eur:qk]&quot;' value='Actual Sales' />
+        </aliases>
+      </column>
+      <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+      </column>
+      <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+      </column>
+      <column caption='Selected Budget Variance' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614592024580]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Calculation_1122614585049089] - [Calculation_1122614590152707]' />
+      </column>
+      <column caption='Selected Target Achievement' datatype='real' default-format='p0.00%' name='[Calculation_1122614593134598]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Calculation_1122614590152707] != 0 THEN&#13;&#10;    [Calculation_1122614585049089] / [Calculation_1122614590152707]&#13;&#10;END' />
+      </column>
+      <column caption='Selected Gross Margin' datatype='real' default-format='p0.00%' name='[Calculation_1122614594682887]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Calculation_1122614585049089] != 0 THEN&#13;&#10;    SUM(&#13;&#10;        IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;        THEN [gross_profit_eur]&#13;&#10;        END&#13;&#10;    ) / [Calculation_1122614585049089]&#13;&#10;END' />
+      </column>
+      <column caption='Previous Year Net Sales' datatype='real' name='[Calculation_1122614595084296]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = DATEADD(&apos;year&apos;, -1, [Parameters].[Parameter 1122614583963648])&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+      </column>
+      <column caption='Selected YoY Growth' datatype='real' default-format='p0.00%' name='[Calculation_1122614595174409]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Calculation_1122614595084296] != 0 THEN&#13;&#10;    ([Calculation_1122614585049089] - [Calculation_1122614595084296])&#13;&#10;    / [Calculation_1122614595084296]&#13;&#10;END' />
+      </column>
+      <column caption='Budget Status' datatype='string' name='[Calculation_1122614596501514]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='IF ISNULL([Calculation_1122614592024580]) THEN&#13;&#10;    &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614592024580] &lt; 0 THEN&#13;&#10;    &quot;Below budget&quot;&#13;&#10;ELSE&#13;&#10;    &quot;At or above budget&quot;&#13;&#10;END' />
+      </column>
+      <column caption='YoY Status' datatype='string' name='[Calculation_1122614686961675]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='IF ISNULL([Calculation_1122614595174409]) THEN &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614595174409] &gt;= 0 THEN &quot;Growth&quot;&#13;&#10;ELSE &quot;Decline&quot;&#13;&#10;END' />
+      </column>
+      <column caption='sales_financials.csv' datatype='table' name='[__tableau_internal_object_id__].[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[actual_lenses]' role='measure' type='quantitative' />
+      <column datatype='real' name='[actual_net_price_eur]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[actual_packs]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[budget_lenses]' role='measure' type='quantitative' />
+      <column datatype='real' name='[budget_net_price_eur]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[budget_packs]' role='measure' type='quantitative' />
+      <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+      <column datatype='real' name='[budget_variance_eur]' role='measure' type='quantitative' />
+      <column datatype='real' name='[cogs_eur]' role='measure' type='quantitative' />
+      <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+      <column datatype='real' name='[gross_profit_eur]' role='measure' type='quantitative' />
+      <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[pack_size]' role='measure' type='quantitative' />
+      <column datatype='real' name='[price_effect_eur]' role='measure' type='quantitative' />
+      <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+      <column-instance column='[actual_lenses]' derivation='Sum' name='[sum:actual_lenses:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[actual_net_price_eur]' derivation='Sum' name='[sum:actual_net_price_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[actual_packs]' derivation='Sum' name='[sum:actual_packs:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[budget_lenses]' derivation='Sum' name='[sum:budget_lenses:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[budget_net_price_eur]' derivation='Sum' name='[sum:budget_net_price_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[budget_packs]' derivation='Sum' name='[sum:budget_packs:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[budget_revenue_eur]' derivation='Sum' name='[sum:budget_revenue_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[budget_variance_eur]' derivation='Sum' name='[sum:budget_variance_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[cogs_eur]' derivation='Sum' name='[sum:cogs_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[gross_profit_eur]' derivation='Sum' name='[sum:gross_profit_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[net_sales_eur]' derivation='Sum' name='[sum:net_sales_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[pack_size]' derivation='Sum' name='[sum:pack_size:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[price_effect_eur]' derivation='Sum' name='[sum:price_effect_eur:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614585049089]' derivation='User' name='[usr:Calculation_1122614585049089:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614590152707]' derivation='User' name='[usr:Calculation_1122614590152707:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614592024580]' derivation='User' name='[usr:Calculation_1122614592024580:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614593134598]' derivation='User' name='[usr:Calculation_1122614593134598:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614594682887]' derivation='User' name='[usr:Calculation_1122614594682887:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614595084296]' derivation='User' name='[usr:Calculation_1122614595084296:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614595174409]' derivation='User' name='[usr:Calculation_1122614595174409:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1122614596501514]' derivation='User' name='[usr:Calculation_1122614596501514:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Calculation_1122614686961675]' derivation='User' name='[usr:Calculation_1122614686961675:nk]' pivot='key' type='nominal' />
+      <group caption='Action (country)' hidden='true' name='[Action (country)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[country]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (customer_segment)' hidden='true' name='[Action (customer_segment)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[customer_segment]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (product_id)' hidden='true' name='[Action (product_id)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[product_id]' />
+        </groupfilter>
+      </group>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1ycxlak17vr0sb1gwtk2c05nu9e5.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/27/2026 11:11:22 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month</remote-alias>
+              <ordinal>0</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country</remote-alias>
+              <ordinal>1</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_id</remote-alias>
+              <ordinal>2</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_segment</remote-alias>
+              <ordinal>3</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>actual_packs</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[actual_packs]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>actual_packs</remote-alias>
+              <ordinal>4</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>694</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>actual_net_price_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[actual_net_price_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>actual_net_price_eur</remote-alias>
+              <ordinal>5</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>766</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unit_cost_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[unit_cost_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unit_cost_eur</remote-alias>
+              <ordinal>6</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>399</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>budget_packs</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[budget_packs]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>budget_packs</remote-alias>
+              <ordinal>7</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>686</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>budget_net_price_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[budget_net_price_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>budget_net_price_eur</remote-alias>
+              <ordinal>8</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_name</remote-alias>
+              <ordinal>9</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pack_size</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[pack_size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pack_size</remote-alias>
+              <ordinal>10</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>actual_lenses</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[actual_lenses]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>actual_lenses</remote-alias>
+              <ordinal>11</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>816</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>budget_lenses</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[budget_lenses]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>budget_lenses</remote-alias>
+              <ordinal>12</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>825</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_sales_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_sales_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_sales_eur</remote-alias>
+              <ordinal>13</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1411</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>budget_revenue_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[budget_revenue_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>budget_revenue_eur</remote-alias>
+              <ordinal>14</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1059</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>budget_variance_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[budget_variance_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>budget_variance_eur</remote-alias>
+              <ordinal>15</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1411</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cogs_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[cogs_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cogs_eur</remote-alias>
+              <ordinal>16</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1397</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gross_profit_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[gross_profit_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gross_profit_eur</remote-alias>
+              <ordinal>17</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1397</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>volume_effect_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[volume_effect_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>volume_effect_eur</remote-alias>
+              <ordinal>18</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>568</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>price_effect_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[price_effect_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>price_effect_eur</remote-alias>
+              <ordinal>19</ordinal>
+              <family>sales_financials.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1234</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[usr:Calculation_1122614596501514:nk]' type='palette'>
+            <map to='#26998c'>
+              <bucket>&quot;At or above budget&quot;</bucket>
+            </map>
+            <map to='#bf4c52'>
+              <bucket>&quot;Below budget&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#2563eb'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:net_sales_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:actual_net_price_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614595084296:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614585049089:qk]&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_packs:qk]&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:actual_packs:qk]&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614593134598:qk]&quot;</bucket>
+            </map>
+            <map to='#94a3b8'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_revenue_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:pack_size:qk]&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614590152707:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:gross_profit_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614595174409:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_variance_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:price_effect_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_lenses:qk]&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:actual_lenses:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:cogs_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_net_price_eur:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614594682887:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[usr:Calculation_1122614686961675:nk]' type='palette'>
+            <map to='#26998c'>
+              <bucket>&quot;Growth&quot;</bucket>
+            </map>
+            <map to='#bf4c52'>
+              <bucket>&quot;Decline&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Poland&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+          <calculation class='tableau' formula='#2026-11-01#' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='sales_financials.csv' id='sales_financials.csv_BC345764D8FF4211A2D0C98396C4CEB1'>
+            <properties context=''>
+              <relation connection='textscan.1gw78tn1y57h6015yjnar0fkhj01' name='sales_financials.csv' table='[sales_financials#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pl_PL'>
+                  <column datatype='date' name='month' ordinal='0' />
+                  <column datatype='string' name='country' ordinal='1' />
+                  <column datatype='string' name='product_id' ordinal='2' />
+                  <column datatype='string' name='customer_segment' ordinal='3' />
+                  <column datatype='integer' name='actual_packs' ordinal='4' />
+                  <column datatype='real' name='actual_net_price_eur' ordinal='5' />
+                  <column datatype='real' name='unit_cost_eur' ordinal='6' />
+                  <column datatype='integer' name='budget_packs' ordinal='7' />
+                  <column datatype='real' name='budget_net_price_eur' ordinal='8' />
+                  <column datatype='string' name='product_name' ordinal='9' />
+                  <column datatype='integer' name='pack_size' ordinal='10' />
+                  <column datatype='integer' name='actual_lenses' ordinal='11' />
+                  <column datatype='integer' name='budget_lenses' ordinal='12' />
+                  <column datatype='real' name='net_sales_eur' ordinal='13' />
+                  <column datatype='real' name='budget_revenue_eur' ordinal='14' />
+                  <column datatype='real' name='budget_variance_eur' ordinal='15' />
+                  <column datatype='real' name='cogs_eur' ordinal='16' />
+                  <column datatype='real' name='gross_profit_eur' ordinal='17' />
+                  <column datatype='real' name='volume_effect_eur' ordinal='18' />
+                  <column datatype='real' name='price_effect_eur' ordinal='19' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_BAF4E5840D37471B9C120312E5946A13]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='CEE Commercial Performance' type='sheet' worksheet='Budget Variance by Country' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='CEE Commercial Performance' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_D3F85A558E3740929F41F5EFD863247A]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='CEE Commercial Performance' type='sheet' worksheet='Budget Variance by Segment' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='CEE Commercial Performance' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='CEE Commercial Performance' type='sheet' worksheet='Budget Variance by Product' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='CEE Commercial Performance' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Budget Variance by Country'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Variance' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614592024580]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1122614585049089] - [Calculation_1122614590152707]' />
+            </column>
+            <column caption='Budget Status' datatype='string' name='[Calculation_1122614596501514]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Calculation_1122614592024580]) THEN&#13;&#10;    &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614592024580] &lt; 0 THEN&#13;&#10;    &quot;Below budget&quot;&#13;&#10;ELSE&#13;&#10;    &quot;At or above budget&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614592024580]' derivation='User' name='[usr:Calculation_1122614592024580:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1122614596501514]' derivation='User' name='[usr:Calculation_1122614596501514:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:country:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' scope='cols' value='Revenue Variance (EUR)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' />
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:country:nk]</rows>
+        <cols>[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]</cols>
+      </table>
+      <simple-id uuid='{31617D98-50AB-43C3-BD43-9765CD830736}' />
+    </worksheet>
+    <worksheet name='Budget Variance by Product'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Variance' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614592024580]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1122614585049089] - [Calculation_1122614590152707]' />
+            </column>
+            <column caption='Budget Status' datatype='string' name='[Calculation_1122614596501514]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Calculation_1122614592024580]) THEN&#13;&#10;    &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614592024580] &lt; 0 THEN&#13;&#10;    &quot;Below budget&quot;&#13;&#10;ELSE&#13;&#10;    &quot;At or above budget&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column-instance column='[product_id]' derivation='None' name='[none:product_id:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614592024580]' derivation='User' name='[usr:Calculation_1122614592024580:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1122614596501514]' derivation='User' name='[usr:Calculation_1122614596501514:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:product_id:nk]' direction='ASC' using='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' scope='cols' value='Revenue Variance (EUR)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' />
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:product_id:nk]</rows>
+        <cols>[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]</cols>
+      </table>
+      <simple-id uuid='{1D029D59-D2E0-44BB-B0CB-58FC9E824C41}' />
+    </worksheet>
+    <worksheet name='Budget Variance by Segment'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Variance' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614592024580]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1122614585049089] - [Calculation_1122614590152707]' />
+            </column>
+            <column caption='Budget Status' datatype='string' name='[Calculation_1122614596501514]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Calculation_1122614592024580]) THEN&#13;&#10;    &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614592024580] &lt; 0 THEN&#13;&#10;    &quot;Below budget&quot;&#13;&#10;ELSE&#13;&#10;    &quot;At or above budget&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614592024580]' derivation='User' name='[usr:Calculation_1122614592024580:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1122614596501514]' derivation='User' name='[usr:Calculation_1122614596501514:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:customer_segment:nk]' direction='ASC' using='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' scope='cols' value='Revenue Variance (EUR)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' />
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1li2z2a17vtua91crg59g0xq0pe4].[none:customer_segment:nk]</rows>
+        <cols>[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]</cols>
+      </table>
+      <simple-id uuid='{449228A2-0782-4ACA-BA18-0CC31658DCA8}' />
+    </worksheet>
+    <worksheet name='KPI - Budget Revenue'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614590152707]' derivation='User' name='[usr:Calculation_1122614590152707:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614590152707:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>BUDGET REVENUE</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614590152707:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1A8B991C-32A4-48EA-B2BA-A91B729FAB3A}' />
+    </worksheet>
+    <worksheet name='KPI - Budget Variance'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Variance' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614592024580]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1122614585049089] - [Calculation_1122614590152707]' />
+            </column>
+            <column caption='Budget Status' datatype='string' name='[Calculation_1122614596501514]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Calculation_1122614592024580]) THEN&#13;&#10;    &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614592024580] &lt; 0 THEN&#13;&#10;    &quot;Below budget&quot;&#13;&#10;ELSE&#13;&#10;    &quot;At or above budget&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614592024580]' derivation='User' name='[usr:Calculation_1122614592024580:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1122614596501514]' derivation='User' name='[usr:Calculation_1122614596501514:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' />
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>BUDGET VARIANCE</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614592024580:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9A7F9E8B-B2B6-4CDB-ABFF-C34F2382AA4A}' />
+    </worksheet>
+    <worksheet name='KPI - Gross Margin'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Gross Margin' datatype='real' default-format='p0.00%' name='[Calculation_1122614594682887]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Calculation_1122614585049089] != 0 THEN&#13;&#10;    SUM(&#13;&#10;        IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;        THEN [gross_profit_eur]&#13;&#10;        END&#13;&#10;    ) / [Calculation_1122614585049089]&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='real' name='[gross_profit_eur]' role='measure' type='quantitative' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614594682887]' derivation='User' name='[usr:Calculation_1122614594682887:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614594682887:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>GROSS MARGIN</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614594682887:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{58BDD3EA-107A-419D-8155-0AB5ABE81A0C}' />
+    </worksheet>
+    <worksheet name='KPI - Net Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614585049089]' derivation='User' name='[usr:Calculation_1122614585049089:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614585049089:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>NET SALES</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614585049089:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BC726679-2F28-421D-A6B6-6AEB36A296EA}' />
+    </worksheet>
+    <worksheet name='KPI - Target Achievement'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Budget Revenue' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614590152707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [budget_revenue_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected Target Achievement' datatype='real' default-format='p0.00%' name='[Calculation_1122614593134598]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Calculation_1122614590152707] != 0 THEN&#13;&#10;    [Calculation_1122614585049089] / [Calculation_1122614590152707]&#13;&#10;END' />
+            </column>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614593134598]' derivation='User' name='[usr:Calculation_1122614593134598:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614593134598:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>TARGET ACHIEVEMENT</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614593134598:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{39B39676-329D-4AA6-BA5A-FE3721BB31D7}' />
+    </worksheet>
+    <worksheet name='KPI - YoY Growth'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+              <calculation class='tableau' formula='#2026-11-01#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column caption='Selected Net Sales' datatype='real' default-format='c&quot;€&quot;#,##0.00;-&quot;€&quot;#,##0.00' name='[Calculation_1122614585049089]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = [Parameters].[Parameter 1122614583963648]&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Previous Year Net Sales' datatype='real' name='[Calculation_1122614595084296]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [month] = DATEADD(&apos;year&apos;, -1, [Parameters].[Parameter 1122614583963648])&#13;&#10;    THEN [net_sales_eur]&#13;&#10;    END&#13;&#10;)' />
+            </column>
+            <column caption='Selected YoY Growth' datatype='real' default-format='p0.00%' name='[Calculation_1122614595174409]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Calculation_1122614595084296] != 0 THEN&#13;&#10;    ([Calculation_1122614585049089] - [Calculation_1122614595084296])&#13;&#10;    / [Calculation_1122614595084296]&#13;&#10;END' />
+            </column>
+            <column caption='YoY Status' datatype='string' name='[Calculation_1122614686961675]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Calculation_1122614595174409]) THEN &quot;No data&quot;&#13;&#10;ELSEIF [Calculation_1122614595174409] &gt;= 0 THEN &quot;Growth&quot;&#13;&#10;ELSE &quot;Decline&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1122614595174409]' derivation='User' name='[usr:Calculation_1122614595174409:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1122614686961675]' derivation='User' name='[usr:Calculation_1122614686961675:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614686961675:nk]' />
+              <text column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614595174409:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='12'>YOY GROWTH</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Bold' fontsize='30'><![CDATA[<[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614595174409:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E77DADC2-326D-44C7-B3FD-15248AF7A2AC}' />
+    </worksheet>
+    <worksheet name='Monthly Sales vs Budget'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='sales_financials' name='federated.1li2z2a17vtua91crg59g0xq0pe4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1li2z2a17vtua91crg59g0xq0pe4'>
+            <column datatype='real' name='[budget_revenue_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[net_sales_eur]' role='measure' type='quantitative' />
+            <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+            <column-instance column='[budget_revenue_eur]' derivation='Sum' name='[sum:budget_revenue_eur:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[net_sales_eur]' derivation='Sum' name='[sum:net_sales_eur:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:budget_revenue_eur:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1li2z2a17vtua91crg59g0xq0pe4].[sum:net_sales_eur:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_BAF4E5840D37471B9C120312E5946A13]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]'>
+            <groupfilter function='level-members' level='[customer_segment]' user:ui-action-filter='[Action2_D3F85A558E3740929F41F5EFD863247A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]'>
+            <groupfilter function='level-members' level='[product_id]' user:ui-action-filter='[Action3_82BF31C5CA10402D9F6F917C13F69FA9]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (country)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (product_id)]</column>
+            <column>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Action (customer_segment)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' domain-expand='false' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Multiple Values]' field-type='quantitative' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[Multiple Values]' scope='rows' value='Revenue (EUR)' />
+            <format attr='title' class='0' field='[federated.1li2z2a17vtua91crg59g0xq0pe4].[tmn:month:qk]' scope='cols' value='Month' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]' />
+              <lod column='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1li2z2a17vtua91crg59g0xq0pe4].[Multiple Values]</rows>
+        <cols>[federated.1li2z2a17vtua91crg59g0xq0pe4].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{C9832F8F-47DC-469E-B0A7-B8A7D1726A6B}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='CEE Commercial Performance'>
+      <style />
+      <size maxheight='1000' maxwidth='1440' minheight='1000' minwidth='1440' sizing-mode='fixed' />
+      <datasources>
+        <datasource name='Parameters' />
+      </datasources>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Reporting Month' datatype='date' name='[Parameter 1122614583963648]' param-domain-type='list' role='measure' type='quantitative' value='#2026-11-01#'>
+          <calculation class='tableau' formula='#2026-11-01#' />
+          <members>
+            <member value='#2024-12-01#' />
+            <member value='#2025-01-01#' />
+            <member value='#2025-02-01#' />
+            <member value='#2025-03-01#' />
+            <member value='#2025-04-01#' />
+            <member value='#2025-05-01#' />
+            <member value='#2025-06-01#' />
+            <member value='#2025-07-01#' />
+            <member value='#2025-08-01#' />
+            <member value='#2025-09-01#' />
+            <member value='#2025-10-01#' />
+            <member value='#2025-11-01#' />
+            <member value='#2025-12-01#' />
+            <member value='#2026-01-01#' />
+            <member value='#2026-02-01#' />
+            <member value='#2026-03-01#' />
+            <member value='#2026-04-01#' />
+            <member value='#2026-05-01#' />
+            <member value='#2026-06-01#' />
+            <member value='#2026-07-01#' />
+            <member value='#2026-08-01#' />
+            <member value='#2026-09-01#' />
+            <member value='#2026-10-01#' />
+            <member value='#2026-11-01#' />
+          </members>
+        </column>
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98400' id='8' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='98888' x='556' y='800'>
+            <zone h='98400' id='3' param='vert' type-v2='layout-flow' w='49444' x='556' y='800'>
+              <zone h='7700' id='5' param='horz' type-v2='layout-flow' w='49444' x='556' y='800'>
+                <zone forceUpdate='true' h='7700' id='21' type-v2='text' w='49444' x='556' y='800'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Arial' fontsize='24'>CEE Commercial Performance</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Arial' fontsize='12'>Monthly Management Dashboard</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98400' id='7' is-fixed='true' param='vert' type-v2='layout-flow' w='49444' x='50000' y='800' />
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='11000' id='6' name='KPI - Net Sales' show-title='false' w='31944' x='1389' y='10000'>
+          <layout-cache type-h='cell' type-w='cell' />
+        </zone>
+        <zone h='11000' id='10' name='KPI - Budget Revenue' show-title='false' w='31944' x='34028' y='10000'>
+          <layout-cache type-h='cell' type-w='cell' />
+        </zone>
+        <zone h='11000' id='11' name='KPI - Budget Variance' show-title='false' w='31944' x='66667' y='10000'>
+          <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+        </zone>
+        <zone h='11000' id='12' name='KPI - Target Achievement' show-title='false' w='31944' x='1389' y='22000'>
+          <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+        </zone>
+        <zone h='11000' id='13' name='KPI - Gross Margin' show-title='false' w='31944' x='34028' y='22000' />
+        <zone h='11000' id='14' name='KPI - YoY Growth' show-title='false' w='31944' x='66667' y='22000' />
+        <zone h='30000' id='15' name='Budget Variance by Country' w='40972' x='57639' y='35000'>
+          <layout-cache minwidth='180' type-h='cell' type-w='scalable' />
+        </zone>
+        <zone h='29000' id='17' name='Budget Variance by Product' w='48264' x='1389' y='66000'>
+          <layout-cache minwidth='180' type-h='cell' type-w='scalable' />
+        </zone>
+        <zone h='32400' id='19' name='Monthly Sales vs Budget' w='55556' x='1389' y='35000' />
+        <zone h='29000' id='18' name='Budget Variance by Segment' w='48264' x='50347' y='66000' />
+        <zone h='7500' id='16' name='Budget Variance by Country' pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type-v2='color' w='11181' x='64583' y='1500' />
+        <zone h='7500' id='20' name='Monthly Sales vs Budget' pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]' type-v2='color' w='13194' x='50694' y='1500' />
+        <zone h='6500' id='9' mode='compact' param='[Parameters].[Parameter 1122614583963648]' type-v2='paramctrl' w='17361' x='81250' y='1500' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='2150' minheight='2150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='24' param='vert' type-v2='layout-flow' w='98888' x='556' y='800'>
+                <zone forceUpdate='true' h='7700' id='21' type-v2='text' w='49444' x='556' y='800'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Arial' fontsize='24'>CEE Commercial Performance</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Arial' fontsize='12'>Monthly Management Dashboard</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6500' id='9' mode='compact' param='[Parameters].[Parameter 1122614583963648]' type-v2='paramctrl' w='17361' x='81250' y='1500'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='6' is-fixed='true' name='KPI - Net Sales' show-title='false' w='31944' x='1389' y='10000'>
+                  <layout-cache type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='10' is-fixed='true' name='KPI - Budget Revenue' show-title='false' w='31944' x='34028' y='10000'>
+                  <layout-cache type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='11' is-fixed='true' name='KPI - Budget Variance' show-title='false' w='31944' x='66667' y='10000'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='12' is-fixed='true' name='KPI - Target Achievement' show-title='false' w='31944' x='1389' y='22000'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='13' is-fixed='true' name='KPI - Gross Margin' show-title='false' w='31944' x='34028' y='22000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='11000' id='14' is-fixed='true' name='KPI - YoY Growth' show-title='false' w='31944' x='66667' y='22000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='32400' id='19' is-fixed='true' name='Monthly Sales vs Budget' w='55556' x='1389' y='35000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7500' id='20' name='Monthly Sales vs Budget' pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]' type-v2='color' w='13194' x='50694' y='1500'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='30000' id='15' is-fixed='true' name='Budget Variance by Country' w='40972' x='57639' y='35000'>
+                  <layout-cache minwidth='180' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7500' id='16' name='Budget Variance by Country' pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type-v2='color' w='11181' x='64583' y='1500'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='29000' id='17' is-fixed='true' name='Budget Variance by Product' w='48264' x='1389' y='66000'>
+                  <layout-cache minwidth='180' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='29000' id='18' is-fixed='true' name='Budget Variance by Segment' w='48264' x='50347' y='66000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{76B10C60-FE88-4B30-86A4-653294BC7D71}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='KPI - Net Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='178'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F059CBAB-DC54-4877-B47B-8F3D5AEA6777}' />
+    </window>
+    <window class='worksheet' name='KPI - Budget Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='177'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A69A895A-7F55-4391-90B2-6067224435DA}' />
+    </window>
+    <window class='worksheet' name='KPI - Budget Variance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='176'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{B501F9F3-9300-4EC5-8C58-217854F6239C}' />
+    </window>
+    <window class='worksheet' name='KPI - Target Achievement'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='176'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E486B83C-F571-4964-A5DC-25CAE4503214}' />
+    </window>
+    <window class='worksheet' name='KPI - Gross Margin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='176'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{EE1C906B-68DF-4066-A23F-63D379B9DD6D}' />
+    </window>
+    <window class='worksheet' name='KPI - YoY Growth'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='176'>
+            <card mode='compact' param='[Parameters].[Parameter 1122614583963648]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614686961675:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F4C5699D-D84D-4A76-B675-110ACCB73A56}' />
+    </window>
+    <window class='worksheet' name='Budget Variance by Country'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D9FCB17E-482C-49CD-B176-7B0937F1343F}' />
+    </window>
+    <window class='worksheet' name='Budget Variance by Product'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F4142DE0-824A-4BF9-AD97-950D26B20E66}' />
+    </window>
+    <window class='worksheet' name='Budget Variance by Segment'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[usr:Calculation_1122614596501514:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{1C52A3DA-1CD5-4E20-BDB6-31D2BBE59FE7}' />
+    </window>
+    <window class='worksheet' name='Monthly Sales vs Budget'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1li2z2a17vtua91crg59g0xq0pe4].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2C2A8FDC-38BE-4E05-9187-731726518C1C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='CEE Commercial Performance'>
+      <viewpoints>
+        <viewpoint name='Budget Variance by Country'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Budget Variance by Product'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Budget Variance by Segment'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Budget Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Budget Variance'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Gross Margin'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Net Sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Target Achievement'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - YoY Growth'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Monthly Sales vs Budget'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='13' />
+      <simple-id uuid='{7D0B6D2D-4FF2-4106-AECE-78CB89B73D6C}' />
+    </window>
+  </windows>
+</workbook>
