@@ -162,6 +162,7 @@ cee-commercial-performance/
 - [Data Quality Report](reports/data_quality_report.csv)
 - [Data Dictionary](data/data_dictionary.md)
 - [Tableau Packaged Workbook](tableau/cee_commercial_performance.twbx)
+- [Executive Summary](reports/executive_summary.md)
 
 ## Getting Started
 
