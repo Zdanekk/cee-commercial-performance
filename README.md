@@ -7,7 +7,7 @@ An end-to-end commercial analytics and FP&A portfolio project focused on sales p
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jan.zdaniewicz/viz/CEECommercialPerformance/CEECommercialPerformance)
 
-![CEE Commercial Performance Dashboard](screenshots/cee_commercial_performance.webp)
+![CEE Commercial Performance Dashboard](screenshots/cee_commercial_performance.png)
 
 ## Business Objectives
 
